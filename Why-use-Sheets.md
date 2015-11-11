@@ -1,11 +1,11 @@
 Why use Sheets?
 
-* [Powerful inbuilt elements.](#Powerful)
-* [Quick development time for graphical applications.](#Quick)
-* [Efficient, flicker free rendering.](#Efficient)
-* [Extendible with support for advanced graphics manipulation.](#Extendible)
-* [Easy to use internal API when creating custom elements.](#Custom)
-* [Compatibility with CraftOS planned.](#Compatibility)
+* [Powerful inbuilt elements.](#powerful)
+* [Quick development time for graphical applications.](#quick)
+* [Efficient, flicker free rendering.](#efficient)
+* [Extendible with support for advanced graphics manipulation.](#extendible)
+* [Easy to use internal API when creating custom elements.](#custom)
+* [Compatibility with CraftOS planned.](#compatibility)
 
 # Powerful
 
