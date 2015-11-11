@@ -34,7 +34,7 @@ First, you can create an [Application](https://github.com/Exerro/Sheets/wiki/App
 local application = sheets.Application()
 ```
 
-Application is a class that handles events and screens. Screens contain elements and draw to various terminals and monitors. By default, an Application will have a Screen that draws to the computer screen, under the name `screen`, so `application.screen` following the code above. In short, if you want to make things draw to the screen, add them to `application.screen`.
+Application is a class that handles events and screens. Screens contain elements and draw to various terminals and monitors. By default, an Application will have a Screen object that draws to the computer screen, which is accessible as `application.screen`. In short, if you want to make things draw to the screen, add them to `application.screen`.
 
 Now, to add some things. If you've built with Annex, not all elements will be available, which is noted [here](https://github.com/Exerro/Sheets/wiki/Using-Sheets-with-Annex). Otherwise, you can use every element Sheets provides. Let's make a button.
 
