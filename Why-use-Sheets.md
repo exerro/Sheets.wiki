@@ -9,7 +9,7 @@ Why use Sheets?
 
 # Powerful
 
-Sheets is powerful. With just the inbuilt elements, you can make buttons, scrollbars, text input fields, beautiful animations, advanced styling options.
+Sheets is powerful. With just the inbuilt elements, you can make buttons, scrollbars, text input fields, beautiful animations, and advanced styling options. In the near future, an XML-like language/format will be added, allowing entire applications to be loaded without a single line of Lua code!
 
 # Quick
 
