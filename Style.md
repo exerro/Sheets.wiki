@@ -40,6 +40,23 @@ value = Style:getField( string field )
 
 Returns the value of a [field](#field-names) for the style.
 
+## Static functions
+
+### addToTemplate()
+
+```
+Style.addToTemplate( Class class, table fields )
+```
+
+Modifies the default values of a class style. `fields` should be formatted as follows:
+
+```lua
+{
+    ["field"] = value_one;
+    ["field.state"] = value_two;
+}
+```
+
 # Field names
 
 Field names are identifiers for specific attributes of a style. Some examples:
