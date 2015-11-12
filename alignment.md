@@ -4,20 +4,20 @@ The alignment enumeration contains the values associated with different text ali
 
 ### Variables
 
-Left - `alignment.left`
-Centre - `alignment.centre`
-Center - `alignment.center`
-Right - `alignment.right`
-Top - `alignment.top`
-Bottom - `alignment.bottom`
+- Left - `alignment.left`
+- Centre - `alignment.centre`
+- Center - `alignment.center`
+- Right - `alignment.right`
+- Top - `alignment.top`
+- Bottom - `alignment.bottom`
 
 ### Macros
 
 > Note, these are for use with Annex **only**.
 
-Left - `ALIGNMENT_LEFT`
-Centre - `ALIGNMENT_CENTRE`
-Center - `ALIGNMENT_CENTER`
-Right - `ALIGNMENT_RIGHT`
-Top - `ALIGNMENT_TOP`
-Bottom - `ALIGNMENT_BOTTOM`
+- Left - `ALIGNMENT_LEFT`
+- Centre - `ALIGNMENT_CENTRE`
+- Center - `ALIGNMENT_CENTER`
+- Right - `ALIGNMENT_RIGHT`
+- Top - `ALIGNMENT_TOP`
+- Bottom - `ALIGNMENT_BOTTOM`
