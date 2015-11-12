@@ -2,7 +2,7 @@
 
 First of all, you'll want to download Sheets.
 
-If you're using [Annex](https://www.github.com/Exerro/Annex), you'll want to download the `src` folder under the name `sheets`, as well as the [graphics library](https://github.com/Exerro/CC-Graphics-Library) under the name `graphics`. See [Using Sheets with Annex](https://github.com/Exerro/Sheets/wiki/Using-Sheets-with-Annex).
+If you're using [Annex](https://www.github.com/Exerro/Annex), you'll want to download the `src` folder under the name `sheets`, as well as the [graphics library](https://github.com/Exerro/CC-Graphics-Library) under the name `graphics`. See [[Using Sheets with Annex]].
 
 Otherwise, you'll need to decide whether you want to use it as an API or a library. The only difference here is that if you use the library version, you can keep `sheets` local, rather than having it added to `_G`. Download the respective file from the [builds](https://github.com/Exerro/Sheets/tree/master/builds) folder.
 
@@ -28,7 +28,7 @@ Application
         Element
 ```
 
-First, you can create an [Application](https://github.com/Exerro/Sheets/wiki/Application-Class), like this:
+First, you can create an [[Application]], like this:
 
 ```lua
 local application = sheets.Application()
@@ -36,7 +36,7 @@ local application = sheets.Application()
 
 Application is a class that handles events and screens. Screens contain elements and draw to various terminals and monitors. By default, an Application will have a Screen object that draws to the computer screen, which is accessible as `application.screen`. In short, if you want to make things draw to the screen, add them to `application.screen`.
 
-Now, to add some things. If you've built with Annex, not all elements will be available, which is noted [here](https://github.com/Exerro/Sheets/wiki/Using-Sheets-with-Annex). Otherwise, you can use every element Sheets provides. Let's make a button.
+Now, to add some things. If you've built with Annex, not all elements will be available, which is in [[Using-Sheets-with-Annex]]. Otherwise, you can use every element Sheets provides. Let's make a button.
 
 ```lua
 local button = Button( 0, 0, 20, 5, "Hello world!" )
@@ -86,4 +86,4 @@ application:run()
 
 That will make a button at the top, left of the screen which stops the application from running when clicked.
 
-From here, the [tutorials](https://github.com/Exerro/Sheets/wiki/Tutorials) would be a good place to start, and if there's something you don't know (like a function name), see the [documentation](https://github.com/Exerro/Sheets/wiki/Documentation).
+From here, the [[Tutorials]] would be a good place to start, and if there's something you don't know (like a function name), see the [[Documentation]].
