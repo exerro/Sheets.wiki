@@ -5,7 +5,7 @@ Why use Sheets?
 * [Efficient, flicker free rendering.](#efficient)
 * [Extendible with support for advanced graphics manipulation.](#extendible)
 * [Easy to use internal API when creating custom elements.](#custom)
-* [Compatibility with CraftOS planned.](#compatibility)
+* [Compatibility with CraftOS 2.0 planned.](#compatibility)
 
 # Powerful
 
