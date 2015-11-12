@@ -44,9 +44,9 @@ Here is the documentation for everything that makes Sheets.
 ## Interfaces
 
 * [[IAnimation]]
+* [[IAttributeAnimator]]
 * [[IChildContainer]]
 * [[IHasText]]
-* [[IPositionAnimator]]
 * [[ISize]]
 
 ## Enums
