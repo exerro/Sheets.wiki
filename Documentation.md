@@ -56,6 +56,6 @@ Here is the documentation for everything that makes Sheets.
 
 #### From the graphics library
 
-* [area](https://github.com/Exerro/Sheets/wiki/area-Enumeration)
-* [colour](https://github.com/Exerro/Sheets/wiki/colour-Enumeration)
-* [shader](https://github.com/Exerro/Sheets/wiki/shader-Enumeration)
+* [area](https://github.com/Exerro/CC-Graphics-Library/blob/master/docs/area.md)
+* [colour](https://github.com/Exerro/CC-Graphics-Library/blob/master/docs/colour.md)
+* [shader](https://github.com/Exerro/CC-Graphics-Library/blob/master/docs/shader.md)
