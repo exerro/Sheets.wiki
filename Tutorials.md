@@ -11,4 +11,5 @@ Here are a collection of tutorials to help you use Sheets.
 
 - [[Object Structure Tutorial]]
 - [[Application Tutorial]]
+- [[What is a Sheet Tutorial]]
 - [[Core Elements Tutorial]]
