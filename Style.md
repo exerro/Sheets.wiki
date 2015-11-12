@@ -24,6 +24,8 @@ Returns a style identical to the one being operated on. Changed made to one will
 
 ### setField()
 
+> This function is chainable.
+
 ```
 Style:setField( string field, value )
 ```
