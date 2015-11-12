@@ -2,9 +2,9 @@
 
 The clipboard allows you to copy and paste different types of data and share it across the whole of Sheets.
 
-### Functions
+## Functions
 
-##### get
+### get
 
 ```
 data = clipboard.get( string mode )
@@ -12,7 +12,7 @@ data = clipboard.get( string mode )
 
 Returns the value stored for the mode of clipboard given.
 
-##### put
+### put
 
 ```
 clipboard.put( table modes )
@@ -28,7 +28,7 @@ Puts a table of values into the clipboard. `modes` should be formatted as such:
 }
 ```
 
-##### clear
+### clear
 
 ```
 clipboard.clear()
