@@ -12,7 +12,7 @@ class "ClassName" [modifiers] {
 }
 ```
 
-For now, we can ignore the `[modifiers]` part. Once you've made a class, it will be in the global environment with the name you gave it. The name you give the class should be descriptive, for example `Button` or `KeyboardEvent`, and should be camel case starting with an upper case letter. This helps you to differentiate between libraries and classes.
+For now, you can ignore the `[modifiers]` part. Once you've made a class, it will be in the global environment with the name you gave it. The name you give the class should be descriptive, for example `Button` or `KeyboardEvent`, and should be camel case starting with an upper case letter. This helps you to differentiate between libraries and classes.
 
 OOP is a major part of Sheets, and classes are the core aspect of it.
 
@@ -111,29 +111,36 @@ Constructors, as mentioned above, are functions called when an instance is creat
 ```lua
 class "Something" {}
 
-function Something:Something( a, b )
+function Something:Something( ... )
 
 end
 ```
 
-When creating an instance of `Something`, the constructor method is called (once the instance has been fully created, i.e. metatables set up). It is also given the arguments the class was called with, so calling `Something( 1, 2 )` would mean that `a` and `b` of `Something:Something()` would be `1` and `2` respectively. You can have as many arguments as you like in the constructor.
+When creating an instance of `Something`, the constructor method is called (once the instance has been fully created, i.e. metatables set up). It is also given the arguments the class was called with, so calling `Something( 1, 2 )` would pass `1` and `2` to the constructor.
 
 ### Using `self`
 
-Lua has a keyword, `self`, which is great for OOP. When you define a function with colon notation and also call it with colon notation, the variable `self` is a reference to the instance the method is being called on. Take this as an example:
+Lua has a keyword, `self`, which is great for OOP. When used with colon notation, the variable `self` is a reference to the instance the method is being called on. Take this as an example:
 
 ```lua
 class "Person" {
-    name = "";
+    name = ""; -- even if the variable will be defined in the constructor, list it here, with some value that shows it is not final or a default, such as 0 or ""
 }
 
 function Person:Person( name )
-    self.name = name
+    self.name = name -- self is the newly created instance
 end
 
 function Person:printName()
-    print( self.name )
+    print( self.name ) -- self is some instance
 end
-```
 
-You would be able to create a `Person` by calling `Person( name )`, then by calling `instance:printName()`, it would print the name to the screen.
+local a = Person "Benedict"
+local b = Person "Allen"
+
+a:printName() --> Benedict
+b:printName() --> Allen
+
+print( a.name ) --> Benedict
+print( b.name ) --> Allen
+```
