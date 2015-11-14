@@ -7,28 +7,24 @@ A class is a table that contains a bunch of variables and functions. Using Lua's
 In Sheets, you define a class like this:
 
 ```lua
-class "ClassName" [modifiers] {
+class "ClassName" {
     -- variables
 }
 ```
 
-For now, you can ignore the `[modifiers]` part. Once you've made a class, it will be in the global environment with the name you gave it. The name you give the class should be descriptive, for example `Button` or `KeyboardEvent`, and should be camel case starting with an upper case letter. This helps you to differentiate between libraries and classes.
-
-OOP is a major part of Sheets, and classes are the core aspect of it.
-
-> OOP is a programming concept organized around objects rather than "actions" and data rather than logic.
+Once you've made a class, it will be in the global environment with the name you gave it. The name you give the class should be descriptive, for example `Button` or `KeyboardEvent`, and should be camel case starting with an upper case letter. This helps you to differentiate between libraries and classes.
 
 ### Instances
 
 When a class is defined, it is possible to make instances of that class. Each instance will have the same properties as its parent class, but is unique to all other instances of that same class. It could be said that the class simply describes what the instance should look like.
 
-You create an instance by calling the class, as if it were a function:
+You create an instance by calling the class as if it were a function:
 
 ```lua
 local instance = SomeClass()
 ```
 
-Some classes require or allow you to pass in values when you create an instance, for example a `Button`:
+Some classes require or allow you to pass in values when you create an instance, for example a [[Button]]:
 
 ```lua
 local button = Button( x, y, width, height, text )
@@ -64,6 +60,47 @@ A static variable or function is one that should be used with the class itself, 
 
 ```lua
 Class.setCustomConstructor( constructor )
+```
+
+### Constructors
+
+Constructors, as mentioned above, are functions called when an instance is created. Take this as an example:
+
+```lua
+class "Something" {}
+
+function Something:Something( ... )
+    print "A 'Something' instance has been created!"
+end
+```
+
+When creating an instance of `Something`, the constructor method is called. It is also given the arguments the class was called with, so calling `Something( 1, 2 )` would pass `1` and `2` to the constructor. Any return values from the constructor are ignored, and if you want to error, use error level `3` instead of `2`.
+
+### Using `self`
+
+Lua has a keyword, `self`, which is great for OOP. When used with colon notation, the variable `self` is a reference to the instance the method is being called on. Take this as an example:
+
+```lua
+class "Person" {
+    name = ""; -- even if the variable will be defined in the constructor, list it here, with some value that shows it is not final or a default, such as 0 or ""
+}
+
+function Person:Person( name )
+    self.name = name -- self is the newly created instance
+end
+
+function Person:printName()
+    print( self.name ) -- self is some instance
+end
+
+local a = Person "Benedict"
+local b = Person "Allen"
+
+a:printName() --> Benedict
+b:printName() --> Allen
+
+print( a.name ) --> Benedict
+print( b.name ) --> Allen
 ```
 
 ### Syntax
@@ -102,45 +139,4 @@ Local functions should be defined similarly:
 local function f( arguments, ... )
 
 end
-```
-
-### Constructors
-
-Constructors, as mentioned above, are functions called when an instance is created. Take this as an example:
-
-```lua
-class "Something" {}
-
-function Something:Something( ... )
-
-end
-```
-
-When creating an instance of `Something`, the constructor method is called (once the instance has been fully created, i.e. metatables set up). It is also given the arguments the class was called with, so calling `Something( 1, 2 )` would pass `1` and `2` to the constructor.
-
-### Using `self`
-
-Lua has a keyword, `self`, which is great for OOP. When used with colon notation, the variable `self` is a reference to the instance the method is being called on. Take this as an example:
-
-```lua
-class "Person" {
-    name = ""; -- even if the variable will be defined in the constructor, list it here, with some value that shows it is not final or a default, such as 0 or ""
-}
-
-function Person:Person( name )
-    self.name = name -- self is the newly created instance
-end
-
-function Person:printName()
-    print( self.name ) -- self is some instance
-end
-
-local a = Person "Benedict"
-local b = Person "Allen"
-
-a:printName() --> Benedict
-b:printName() --> Allen
-
-print( a.name ) --> Benedict
-print( b.name ) --> Allen
 ```
