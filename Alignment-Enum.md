@@ -1,4 +1,4 @@
-# Alignment enum.
+# Alignment enum
 
 The alignment enumeration contains the values associated with different text alignments, such as `left`.
 
@@ -13,7 +13,7 @@ The alignment enumeration contains the values associated with different text ali
 
 ### Macros
 
-> Note, these are for use with Annex **only**.
+> Note, these are for use with [Annex](Annex) **only**.
 
 - Left - `ALIGNMENT_LEFT`
 - Centre - `ALIGNMENT_CENTRE`
