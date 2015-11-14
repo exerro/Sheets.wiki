@@ -12,7 +12,7 @@ An instance is an object of a class.
 
 ##### property, variable, attribute
 
-All refer to non-function variables of the class or instance.
+All these names refer to non-function variables of the class or instance. Throughout this wiki, we will stick with *properties*.
 
 ##### method
 
@@ -24,7 +24,7 @@ Instance:setX( 5 )
 
 ##### constructor
 
-A constructor is a method that is called when an instance is created. If you have a class called `Class`, and a method called `Class`, that method will be called when an instance is created. More on this later.
+A constructor is a method that is called when an instance is created. In Sheets, constructors are defined as methods with their name matching the name of their parent class. For example, the constructor of the class `Button` has the name `Button`, which means it is equivalent to `Button:Button`. Constructors are not meant to be called by user code, but instead are used internally by the class system.
 
 ##### static
 
