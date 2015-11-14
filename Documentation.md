@@ -1,5 +1,7 @@
 Here is the documentation for everything that makes Sheets.
 
+[[Some notes on documentation]].
+
 ## Libraries
 
 * [[clipboard]]
