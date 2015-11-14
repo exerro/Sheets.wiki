@@ -10,14 +10,14 @@ If you haven't downloaded Sheets yet, take a look at [[Getting Started]].
 * [Sheets advanced topics.](#sheets-advanced-topics)
 * [Sheets internals.](#sheets-internals)
 
-### Sheets fundamentals.
+### Sheets fundamentals
 
 - [[Classes Tutorial]]
 - [[Inheritance Tutorial]]
 - [[Interfaces Tutorial]]
 - [[Operator Overloading Tutorial]]
 
-### Sheets basics.
+### Sheets basics
 
 - [[Object Structure Tutorial]]
 - [[Application and Screens Tutorial]]
@@ -28,14 +28,14 @@ If you haven't downloaded Sheets yet, take a look at [[Getting Started]].
 - [[Callbacks Tutorial]]
 - [[Common Problems]]
 
-### Sheets with Annex.
+### Sheets with Annex
 
 - [[Using Sheets with Annex]]
 - [[Build Flags Tutorial]]
 - [[Enum Usage Tutorial]]
 - [[Custom Preprocessor Instructions Tutorial]]
 
-### Sheets advanced topics.
+### Sheets advanced topics
 
 - [[Efficiency Tutorial]]
 - [[Animation Tutorial]]
@@ -43,7 +43,7 @@ If you haven't downloaded Sheets yet, take a look at [[Getting Started]].
 - [[Dynamic Resizing Content Tutorial]]
 - [[Intuitive Interfaces Tutorial]]
 
-### Sheets internals.
+### Sheets internals
 
 - [[Event System Tutorial]]
 - [[Graphics System Tutorial]]
