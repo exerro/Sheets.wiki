@@ -36,35 +36,50 @@ Beware, however, that if the developer passes in an incorrect type parameter tha
 return self.super:SuperClassName( ... )
 ```
 
-### Accessing super values.
+### Accessing super values
 
 A child class is perfectly capable of overriding a method. Sometimes, it is necessary to do this, but still use the original. For cases like this, instances have access to `self.super`. `self.super` is, in ways, the instance created as if it were a member of its super class. By using `self.super:method()`, you can call the method of the super class, rather than the overridden method of the instance itself. If the member class extends a class which extends another class, you can use `self.super.super`, and so on.
 
 ```lua
+-- Create a new empty class called Base
 class "Base" {}
 
+-- Create a method for the Base class called Base:print()
 function Base:print()
-    print "I was printed"
+    print( "I was printed" )
 end
 
+-- Create a new empty class called Child that will extend Base
 class "Child" extends "Base" {}
 
+-- While Child inherits its methods from Base and therefore already contains Child:print() (with the same functionality as Base:print()), we will override this method and replace it with a new one
 function Child:print()
-    print "I was overridden, but..."
+    -- Our custom method will print its own text at first
+    print( "I was overridden, but..." )
+    
+    -- But then also call the /original/ function of Child's super class (the Base class)
     self.super:print()
 end
 
+-- Create a new instance of Child
 local a = Child()
+
+-- Call the overridden method Child:print()
 a:print()
+-- The output will show us that Child:print() was called and then proceeded to call Child.super:print() (Base:print())
 --> I was overridden, but...
 --> I was printed
 
+-- Create a new instance of Base
 local b = Base()
+
+-- Call the method Base:print()
 b:print()
+-- The Base:print() method is still the original function
 --> I was printed
 ```
 
-### When and when not to use inheritance.
+### When and when not to use inheritance
 
 - [x] Child classes use 90%+ of the super class.
 - [x] More than one child class.
