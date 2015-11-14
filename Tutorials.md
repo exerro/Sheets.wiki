@@ -1,6 +1,6 @@
 Here are a collection of tutorials to help you use Sheets.
 
-### Fundamentals
+### Sheets fundamentals.
 
 - [[Classes Tutorial]]
 - [[Inheritance Tutorial]]
@@ -13,3 +13,19 @@ Here are a collection of tutorials to help you use Sheets.
 - [[Application and Screens Tutorial]]
 - [[What is a Sheet Tutorial]]
 - [[Core Elements Tutorial]]
+- [[Callbacks Tutorial]]
+- [[Common Problems]]
+
+### Sheets advanced topics.
+
+- [[Efficiency Tutorial]]
+- [[Animation Tutorial]]
+- [[Styling Tutorial]]
+- [[Dynamic Resizing Content Tutorial]]
+- [[Intuitive Interfaces Tutorial]]
+
+### Sheets internals.
+
+- [[Event System Tutorial]]
+- [[Graphics System Tutorial]]
+- [[Making Your Own Element Tutorial]]
