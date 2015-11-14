@@ -15,7 +15,6 @@ If you haven't downloaded Sheets yet, take a look at [[Getting Started]].
 - [[Classes Tutorial]]
 - [[Inheritance Tutorial]]
 - [[Interfaces Tutorial]]
-- [[Creating Instances Tutorial]]
 
 ### Sheets basics.
 
