@@ -49,7 +49,7 @@ function Something:Something( ... )
 end
 ```
 
-When creating an instance of `Something`, the constructor method is called. It is also given the arguments the class was called with, so calling `Something( 1, 2 )` would pass `1` and `2` to the constructor. Errors from within constructors must use an error level 1 higher than if they would error from ordinary code.
+When creating an instance of `Something`, the constructor method is called. It is also given the arguments the class was called with, so calling `Something( 1, 2 )` would pass `1` and `2` to the constructor. Errors from within constructors must use an error level 1 higher than if they would error from ordinary code, otherwise the error would be reported at an incorrect position (inside the class system).
 
 ### Using `self`
 
