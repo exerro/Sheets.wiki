@@ -60,8 +60,8 @@ Here is the documentation for everything that makes Sheets.
 
 ## Enums
 
-* [[event]]
-* [[alignment]]
-* [[area]]
-* [[colour]]
-* [[shader]]
+* [[Event Enum]]
+* [[Alignment Enum]]
+* [[Area Enum]]
+* [[Colour Enum]]
+* [[Shader Enum]]
