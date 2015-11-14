@@ -1,4 +1,4 @@
-# Object Structure Tutorial.
+# Object Structure Tutorial
 
 ### Overview
 
