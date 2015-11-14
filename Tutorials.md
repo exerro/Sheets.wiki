@@ -22,6 +22,7 @@ If you haven't downloaded Sheets yet, take a look at [[Getting Started]].
 - [[Object Structure Tutorial]]
 - [[Application and Screens Tutorial]]
 - [[What is a Sheet Tutorial]]
+- [[Coordinate System Tutorial]]
 - [[Core Elements Tutorial]]
 - [[Exceptions Tutorial]]
 - [[Callbacks Tutorial]]
