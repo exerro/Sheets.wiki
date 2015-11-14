@@ -1,4 +1,4 @@
-# Application and Screens Tutorial.
+# Application and Screens Tutorial
 
 Knowing how to use Screens is important to make your program function as intended. Some programs will want to draw one thing to the screen and the left monitor, one thing to the right monitor, and another to the top and bottom monitors. For this, Screens are used. If all you want to do is draw to the computer screen, however, very little work is required.
 
@@ -10,32 +10,35 @@ However, multiple Screens can be added to a single Application, so an Applicatio
 
 To get started, you need to make an Application.
 
-```lua
+```Lua
 local application = Application()
 ```
 
 The default Application screen can be accessed like this:
 
-```lua
+```Lua
 application.screen
 ```
 
 And custom screens can be added like this:
 
-```lua
+```Lua
 local screen_two = Application:addScreen()
 ```
 
 Monitors can be added to that custom screen (and the default application screen), like this:
 
-```lua
+```Lua
 screen_two:addMonitor "left"
 application.screen:addMonitor "right"
 ```
 
 Elements can be added to a Screen just like a Sheet:
 
-```lua
+```Lua
+-- You can use fancy syntactic sugar like this
 local element = screen_two + Sheet( ... )
+
+-- But the above syntax has the same effect as calling the :addChild() method explicitly
 local element_two = application.screen:addChild( Sheet( ... ) )
 ```
