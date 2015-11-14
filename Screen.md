@@ -24,7 +24,7 @@ Screen( Application application, number width, number height )
 Sheet X = Screen + Sheet X
 ```
 
-Alias for [addChild()](#addchild). Adds a Sheet to the Screen and returns it.
+Alias for [addChild()](IChildContainer#addchild). Adds a Sheet to the Screen and returns it.
 
 ## Variables
 
