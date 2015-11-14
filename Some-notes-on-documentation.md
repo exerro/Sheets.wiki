@@ -4,11 +4,15 @@ For types, a class name or Lua type will be given, or if left blank, suggests an
 
 Default values and optional parameters are indicated like `type name = default` and `optional type name` respectively.
 
-For classes, the documentation will be ordered as follows:
+If a method is 'chainable', it means it returns `self` at the end.
+
+For classes, the documentation will be ordered as follows. Note that only relevant sections will be included, so some may be missing from some documentation files.
 
 # Class Class
 
 Class description.
+
+> Extends [link to super]
 
 ## Constructor
 
