@@ -10,6 +10,6 @@ Here are a collection of tutorials to help you use Sheets.
 ### Sheets basics.
 
 - [[Object Structure Tutorial]]
-- [[Application Tutorial]]
+- [[Application and Screens Tutorial]]
 - [[What is a Sheet Tutorial]]
 - [[Core Elements Tutorial]]
