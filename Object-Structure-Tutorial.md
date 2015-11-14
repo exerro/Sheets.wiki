@@ -25,18 +25,18 @@ Take the following structure as an example:
 ```
 Application
     Screen
-        Container
+        Container 1
             Button
-        Container
+        Container 2
             ScrollContainer
-                Text
-                Text
+                Text 1
+                Text 2
                 Checkbox
                 Button
 ```
 
-The `ScrollContainer`'s parent is the second `Container`, and the second `Container`'s first child is the `ScrollContainer`.
+The `ScrollContainer`'s parent is `Container 2`, and `Container 2`'s first child is the `ScrollContainer`.
 
 ### Order of children
 
-The order in which children are shown is important. All children with the same `z` value are in a "last added, last drawn, first handled" order, and children with different `z` values are in a "higher `z`, last drawn, first handled" order. For speed, this is only calculated when a child is added, removed, or has its `z` changed.
+The order in which children are shown is important. All children with the same `z` value are in a "last added, last drawn, first handled" order, and children with different `z` values are in a "higher `z`, last drawn, first handled" order. Essentially, children with lower Z index values are drawn at first (to make them appear behind others) and handled at last (because objects above the current object should receive events first). If two or more children share the same Z index value, they are ordered by the order they were added in. To speed things up, this is only calculated when a child is added, removed, or has its `z` changed.
