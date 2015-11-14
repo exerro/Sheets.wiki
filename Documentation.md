@@ -4,6 +4,7 @@ Here is the documentation for everything that makes Sheets.
 
 * [[clipboard]]
 * [[timer]]
+* [[image]]
 
 ## Classes
 
@@ -28,8 +29,16 @@ Here is the documentation for everything that makes Sheets.
 * [[Text]]
 * [[TextInput]]
 
+#### Graphics
+
+* [[Canvas]]
+* [[ScreenCanvas]]
+* [[DrawingCanvas]]
+* [[Font]]
+
 #### Events
 
+* [[Event]]
 * [[KeyboardEvent]]
 * [[MiscEvent]]
 * [[MouseEvent]]
@@ -53,9 +62,6 @@ Here is the documentation for everything that makes Sheets.
 
 * [[event]]
 * [[alignment]]
-
-#### From the graphics library
-
-* [area](https://github.com/Exerro/CC-Graphics-Library/blob/master/docs/area.md)
-* [colour](https://github.com/Exerro/CC-Graphics-Library/blob/master/docs/colour.md)
-* [shader](https://github.com/Exerro/CC-Graphics-Library/blob/master/docs/shader.md)
+* [[area]]
+* [[colour]]
+* [[shader]]
