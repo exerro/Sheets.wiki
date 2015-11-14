@@ -1,5 +1,6 @@
 # Classes Tutorial
 
+##### This article supposes that you are already more or less familiar with [object-oriented programming](https://en.wikipedia.org/wiki/Object-oriented_programming). If not, please read the [required terminology](Required-Terminology) in order to fully understand this tutorial.
 ### Overview
 
 A class is a table that contains a bunch of variables and functions. Using Lua's metatable functionality, classes behave in special ways, for example, you can call them to create an instance.
@@ -13,6 +14,8 @@ class "ClassName" {
 ```
 
 Once you've made a class, it will be in the global environment with the name you gave it. The name you give the class should be descriptive, for example `Button` or `KeyboardEvent`, and should be camel case starting with an upper case letter. This helps you to differentiate between libraries and classes.
+
+
 
 ### Instances
 
@@ -30,55 +33,27 @@ Some classes require or allow you to pass in values when you create an instance,
 local button = Button( x, y, width, height, text )
 ```
 
-### Terminology
-
-There are some terms that will be used extensively throughout this and other tutorials.
-
-##### instance
-
-An instance is an object of a class.
-
-##### property, variable, attribute
-
-All refer to non-function variables of the class or instance.
-
-##### method
-
-A method is a function that is used with instances and uses colon notation. An example method might be this:
-
-```lua
-Instance:setX( 5 )
-```
-
-##### constructor
-
-A constructor is a method that is called when an instance is created. If you have a class called `Class`, and a method called `Class`, that method will be called when an instance is created. More on this later.
-
-##### static
-
-A static variable or function is one that should be used with the class itself, rather than an instance. An example static function might be this:
-
-```lua
-Class.setCustomConstructor( constructor )
-```
-
 ### Constructors
 
 Constructors, as mentioned above, are functions called when an instance is created. Take this as an example:
 
 ```lua
-class "Something" {}
+class "Something" {}  -- Create an empty class
 
+-- Constructors share the name of their class
 function Something:Something( ... )
-    print "A 'Something' instance has been created!"
+    -- This function will get called every time we call Something() to create a new instace
+    print( "An instance of the 'Something' class has been created!" )
+
+    -- Note that constructors don't return a value, the class system handles the actual class creation
 end
 ```
 
-When creating an instance of `Something`, the constructor method is called. It is also given the arguments the class was called with, so calling `Something( 1, 2 )` would pass `1` and `2` to the constructor. Any return values from the constructor are ignored, and if you want to error, use error level `3` instead of `2`.
+When creating an instance of `Something`, the constructor method is called. It is also given the arguments the class was called with, so calling `Something( 1, 2 )` would pass `1` and `2` to the constructor. Errors from within constructors must use an error level 1 higher than if they would error from ordinary code.
 
 ### Using `self`
 
-Lua has a keyword, `self`, which is great for OOP. When used with colon notation, the variable `self` is a reference to the instance the method is being called on. Take this as an example:
+Lua has a keyword, `self`, which is great for [OOP](https://en.wikipedia.org/wiki/Object-oriented_programming). When used with colon notation, the variable `self` is a reference to the instance the method is being called on. Take this as an example:
 
 ```lua
 class "Person" {
@@ -133,7 +108,7 @@ function ClassName:methodName( arguments, ... )
 end
 ```
 
-Local functions should be defined similarly:
+Local functions should follow the same naming conventions:
 
 ```lua
 local function f( arguments, ... )
