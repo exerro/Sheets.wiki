@@ -48,9 +48,9 @@ b:print()
 
 ### When and when not to use inheritance.
 
-[x] Child classes use 90%+ of the super class.
-[x] More than one child class.
-[x] Children have a lot in common.
-[ ] Many of the child classes don't use things from the super class.
-[ ] Just one child class.
-[ ] Children have very little in common.
+- [x] Child classes use 90%+ of the super class.
+- [x] More than one child class.
+- [x] Children have a lot in common.
+- [ ] Many of the child classes don't use things from the super class.
+- [ ] Just one child class.
+- [ ] Children have very little in common.
