@@ -32,7 +32,7 @@ Defines whether the result of the animation should be rounded, for use with thin
 
 #### addKeyFrame()
 
-> This function is chainable.
+> This method is [chainable](Documentation-Style-Guidelines#chainable-methods).
 
 ```
 Animation:addKeyFrame( number initial, number final, number time = 0.5, optional function easing )
@@ -48,7 +48,7 @@ Same as above, but takes `"transition"`, `"entrance"` and `"exit"` as easing.
 
 #### addPause()
 
-> This function is chainable.
+> This method is [chainable](Documentation-Style-Guidelines#chainable-methods).
 
 ```
 Animation:addPause( number duration )
