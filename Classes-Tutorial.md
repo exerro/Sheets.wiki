@@ -33,6 +33,8 @@ Some classes require or allow you to pass in values when you create an instance,
 local button = Button( x, y, width, height, text )
 ```
 
+Each instance also has a property `class` which is the class it is a member of.
+
 ### Constructors
 
 Constructors, as mentioned above, are functions called when an instance is created. Take this as an example:
