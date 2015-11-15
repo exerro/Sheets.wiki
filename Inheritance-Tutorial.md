@@ -25,7 +25,7 @@ Along with inheritance comes issues when it comes to constructors. If the child 
 To call the constructor of the super class, use
 
 ```lua
-self.super:SuperClassName( ... )
+self:SuperClassName( ... )
 ```
 
 In 9/10 cases, it will be essential to call the super's constructor. However, arguments can be modified to any extent before the super constructor is called, and code can be executed before and after the super's constructor is called.
@@ -33,7 +33,7 @@ In 9/10 cases, it will be essential to call the super's constructor. However, ar
 Beware, however, that if the developer passes in an incorrect type parameter that isn't type checked by a child constructor, the super constructor may throw an exception pointing to the child constructor rather than the developer's code. To get around this, it is worth using a tail-call at the end of the child constructor:
 
 ```lua
-return self.super:SuperClassName( ... )
+return self:SuperClassName( ... )
 ```
 
 ### Accessing super values
