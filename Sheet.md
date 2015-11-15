@@ -163,7 +163,7 @@ The Y position of the cursor, if present.
 
 ### setX()
 
-> This function is chainable.
+> This method is [chainable](https://github.com/Exerro/Sheets/wiki/Some-notes-on-documentation#chainable-methods).
 
 ```
 Sheet:setX( number x )
@@ -173,7 +173,7 @@ Sets the X position of the Sheet, and tells its parent to redraw.
 
 ### setY()
 
-> This function is chainable.
+> This method is [chainable](https://github.com/Exerro/Sheets/wiki/Some-notes-on-documentation#chainable-methods).
 
 ```
 Sheet:setY( number y )
@@ -183,7 +183,7 @@ Sets the Y position of the Sheet, and tells its parent to redraw.
 
 ### setZ()
 
-> This function is chainable.
+> This method is [chainable](https://github.com/Exerro/Sheets/wiki/Some-notes-on-documentation#chainable-methods).
 
 ```
 Sheet:setZ( number z )
@@ -193,7 +193,7 @@ Sets the Z position of the Sheet, and tells its parent to redraw.
 
 ### setID()
 
-> This function is chainable.
+> This method is [chainable](https://github.com/Exerro/Sheets/wiki/Some-notes-on-documentation#chainable-methods).
 
 ```
 Sheet:setID( string id )
@@ -203,7 +203,7 @@ Sets the ID of the Sheet.
 
 ### setStyle()
 
-> This function is chainable.
+> This method is [chainable](https://github.com/Exerro/Sheets/wiki/Some-notes-on-documentation#chainable-methods).
 
 ```
 Sheet:setStyle( Style style, boolean children = false )
@@ -213,7 +213,7 @@ Sets the style of the Sheet, and of children sheets if `children` is `true`.
 
 ### setParent()
 
-> This function is chainable.
+> This method is [chainable](https://github.com/Exerro/Sheets/wiki/Some-notes-on-documentation#chainable-methods).
 
 ```
 Sheet:setParent( Sheet/Screen/nil parent )
@@ -239,7 +239,7 @@ Returns whether the Sheet is visible inside its parent's canvas (doesn't take ov
 
 ### bringToFront()
 
-> This function is chainable.
+> This method is [chainable](https://github.com/Exerro/Sheets/wiki/Some-notes-on-documentation#chainable-methods).
 
 ```
 Sheet:bringToFront()
@@ -249,7 +249,7 @@ Brings the Sheet in front of all other sheets with the same Z value and the same
 
 ### setChanged()
 
-> This function is chainable.
+> This method is [chainable](https://github.com/Exerro/Sheets/wiki/Some-notes-on-documentation#chainable-methods).
 
 ```
 Sheet:setChanged( boolean state = true )
@@ -259,7 +259,7 @@ Tells the Sheet (and its parent) that it needs to redraw.
 
 ### setCursorBlink()
 
-> This function is chainable.
+> This method is [chainable](https://github.com/Exerro/Sheets/wiki/Some-notes-on-documentation#chainable-methods).
 
 ```
 Sheet:setCursorBlink( number x, number y, number colour = WHITE )
@@ -269,7 +269,7 @@ Sets the Sheet's internal cursor blink, causing a redraw.
 
 ### resetCursorBlink()
 
-> This function is chainable.
+> This method is [chainable](https://github.com/Exerro/Sheets/wiki/Some-notes-on-documentation#chainable-methods).
 
 ```
 Sheet:resetCursorBlink()
