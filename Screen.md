@@ -16,16 +16,6 @@ Screen( Application application, number width, number height )
 - [[IChildContainer]]
 - [[ISize]]
 
-## Operator Overloads
-
-### __add
-
-```
-Sheet X = Screen + Sheet X
-```
-
-Alias for [addChild()](IChildContainer#addchild). Adds a Sheet to the Screen and returns it.
-
 ## Variables
 
 ### canvas
