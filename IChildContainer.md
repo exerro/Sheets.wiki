@@ -10,7 +10,7 @@ IChildContainer:IChildContainer()
 
 ## Operator Overloads
 
-### __add
+#### __add
 
 ```
 Sheet X = IChildContainer + Sheet X
@@ -18,10 +18,10 @@ Sheet X = IChildContainer + Sheet X
 
 Alias for [addChild()](#addchild). Adds a Sheet to the object and returns it.
 
-### __concat
+#### __concat
 
 ```
-IChildContainer = IChildContainer + Sheet X
+IChildContainer = IChildContainer .. Sheet X
 ```
 
 Adds a Sheet to the object and returns the object. Due to this, it is chainable:
@@ -32,7 +32,7 @@ object = object .. Sheet( ... ) .. Sheet( ... )
 
 ## Methods
 
-### addChild()
+#### addChild()
 
 ```
 child = IChildContainer:addChild( Sheet child )
@@ -40,7 +40,7 @@ child = IChildContainer:addChild( Sheet child )
 
 Adds and returns a child.
 
-### removeChild()
+#### removeChild()
 
 ```
 child = IChildContainer:removeChild( Sheet child )
@@ -48,7 +48,7 @@ child = IChildContainer:removeChild( Sheet child )
 
 Removes a child. Will return `nil` if the child was not present to begin with.
 
-### getChildren()
+#### getChildren()
 
 ```
 table children = IChildContainer:getChildren()
@@ -56,7 +56,7 @@ table children = IChildContainer:getChildren()
 
 Returns a list of the children of the object.
 
-### getChildById()
+#### getChildById()
 
 ```
 Sheet child = IChildContainer:getChildById( string id )
@@ -64,7 +64,7 @@ Sheet child = IChildContainer:getChildById( string id )
 
 Returns the child found with the given `id`, or `nil` if not present.
 
-### getChildrenWithId()
+#### getChildrenWithId()
 
 ```
 table children = IChildContainer:getChildrenWithId( string id )
@@ -72,7 +72,7 @@ table children = IChildContainer:getChildrenWithId( string id )
 
 Returns a table of all the children with the given `id`.
 
-### getChildrenAt()
+#### getChildrenAt()
 
 ```
 table children = IChildContainer:getChildrenAt( number x, number y )
@@ -80,7 +80,7 @@ table children = IChildContainer:getChildrenAt( number x, number y )
 
 Returns a list of children at the given coordinates (using a `mouse_ping` event to test).
 
-### isChildVisible()
+#### isChildVisible()
 
 ```
 boolean visible = IChildContainer:isChildVisible( Sheet child )
@@ -88,7 +88,7 @@ boolean visible = IChildContainer:isChildVisible( Sheet child )
 
 Returns whether the child is visible based on its location and size.
 
-### repositionChildZIndex()
+#### repositionChildZIndex()
 
 ```
 IChildContainer:repositionChildZIndex( Sheet child )
