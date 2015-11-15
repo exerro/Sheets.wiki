@@ -6,13 +6,13 @@ Contains the `width` and `height` variable as well as setters to update the size
 
 ## Variables
 
-### width
+#### width
 
 `ISize.width` - `number`
 
 The width of the object.
 
-### height
+#### height
 
 `ISize.height` - `number`
 
@@ -20,7 +20,7 @@ The height of the object.
 
 ## Methods
 
-### setWidth()
+#### setWidth()
 
 > This method is [chainable](Some-notes-on-documentation#chainable-methods).
 
@@ -30,7 +30,7 @@ ISize:setWidth( number width )
 
 Sets the width of the object and updates its canvas.
 
-### setHeight()
+#### setHeight()
 
 > This method is [chainable](Some-notes-on-documentation#chainable-methods).
 
