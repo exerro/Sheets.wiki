@@ -1,4 +1,4 @@
-# Event enum.
+# Event enum
 
 The event enumeration contains the values associated with various events, such as a `mouse_click` event.
 
