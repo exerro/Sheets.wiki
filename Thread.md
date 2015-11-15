@@ -17,7 +17,7 @@ Thread( function f, ... )
 
 `Thread.running` - `boolean`
 
-Whether the thread is currently running.
+Whether the thread has not finished and not been stopped.
 
 ## Methods
 
