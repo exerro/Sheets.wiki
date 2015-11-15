@@ -13,7 +13,7 @@ The alignment enumeration contains the values associated with different text ali
 
 ### Macros
 
-> Note, these are for use with [Annex](Annex) **only**.
+> Note, these are for use when [custom-building Sheets](Building Sheets) **only**.
 
 - Left - `ALIGNMENT_LEFT`
 - Centre - `ALIGNMENT_CENTRE`
