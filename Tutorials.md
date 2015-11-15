@@ -6,11 +6,11 @@ It's also worth taking a look at the [[Terminology]] before reading through thes
 
 ## Contents
 
-* [Sheets fundamentals.](#sheets-fundamentals)
-* [Sheets basics.](#sheets-basics)
-* [Sheets with Annex.](#sheets-with-annex)
-* [Sheets advanced topics.](#sheets-advanced-topics)
-* [Sheets internals.](#sheets-internals)
+ * [Sheets fundamentals.](#sheets-fundamentals)
+ * [Sheets basics.](#sheets-basics)
+ * [Sheets with Annex.](#sheets-with-annex)
+ * [Sheets advanced topics.](#sheets-advanced-topics)
+ * [Sheets internals.](#sheets-internals)
 
 ### Sheets fundamentals
 
