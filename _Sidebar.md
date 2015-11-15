@@ -6,4 +6,4 @@
 
 [[Tutorials]]
 
-[Terminology](Required-Terminology)
+[[Terminology]]
