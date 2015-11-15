@@ -4,7 +4,7 @@ The Animation class is used to handle the animation of single values with multip
 
 ## Callbacks
 
-### onFinish()
+#### onFinish()
 
 ```
 Animation:onFinish()
@@ -12,7 +12,7 @@ Animation:onFinish()
 
 Called when the whole animation finishes.
 
-### onFrameFinished()
+#### onFrameFinished()
 
 ```
 Animation:onFrameFinished( number frame )
@@ -22,7 +22,7 @@ Called when an individual frame (including the last one, and pauses) finishes.
 
 ## Variables
 
-### rounded
+#### rounded
 
 `Animation.rounded` - `boolean`
 
@@ -30,7 +30,7 @@ Defines whether the result of the animation should be rounded, for use with thin
 
 ## Methods
 
-### addKeyFrame()
+#### addKeyFrame()
 
 > This function is chainable.
 
@@ -46,7 +46,7 @@ Animation:addKeyFrame( number initial, number final, number duration = 0.5, stri
 
 Same as above, but takes `"transition"`, `"entrance"` and `"exit"` as easing.
 
-### addPause()
+#### addPause()
 
 > This function is chainable.
 
@@ -56,9 +56,9 @@ Animation:addPause( number duration )
 
 Adds a pause to the animation. `duration` seconds will pass before advancing to the next frame after the pause.
 
-### setRounded()
+#### setRounded()
 
-> This function is chainable.
+> This method is [chainable](Documentation-Style-Guidelines#chainable-methods).
 
 ```
 Animation:setRounded()
@@ -66,7 +66,7 @@ Animation:setRounded()
 
 Sets the `rounded` variable of the animation to `true`
 
-### update()
+#### update()
 
 ```
 Animation:update( number dt )
@@ -74,7 +74,7 @@ Animation:update( number dt )
 
 Updates the animation, re-calculating its value based on its frames and pauses. `dt` is the time between now and when it was last updated.
 
-### finished()
+#### finished()
 
 ```
 boolean finished = Animation:finished()
