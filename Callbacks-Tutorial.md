@@ -25,3 +25,13 @@ end
 
 register( callback )
 ```
+
+An actual example of this is with [Application:registerResourceLoader](Application#registerresourceloader):
+
+```lua
+local function loader( content )
+    -- do stuff
+end
+
+application:registerResourceLoader( "type.x", loader )
+```
