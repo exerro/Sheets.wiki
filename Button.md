@@ -27,7 +27,7 @@ Button( number x, number y, number width, number height, string text )
 
 ## Callbacks
 
-> Note, this element uses the `onPreDraw()` callback of [[Sheet]].
+> Note, this element uses the `onPreDraw()` and `onMouseEvent()` callbacks of [[Sheet]].
 
 ### onClick()
 
