@@ -30,9 +30,9 @@ It's also worth taking a look at the [[Terminology]] before reading through thes
 - [[Callbacks Tutorial]]
 - [[Common Problems]]
 
-### Sheets with Annex
+### Building Sheets
 
-- [[Using Sheets with Annex]]
+- [[Building Sheets]]
 - [[Build Flags Tutorial]]
 - [[Enum Usage Tutorial]]
 - [[Custom Preprocessor Instructions Tutorial]]
