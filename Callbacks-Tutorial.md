@@ -1,6 +1,6 @@
 # Callbacks
 
-A callback is a function called when some event happens. An example might be an `onClick` callback of a clickable object.
+A callback is a function called when some event happens. An example might be an `onClick` callback of a clickable object. By using callbacks, there is no need to constantly poll for events, as code is automatically executed after the initial setup.
 
 There are a couple of types of callbacks, and the way they are defined and used is different accordingly.
 
@@ -23,7 +23,7 @@ local function callback( ... )
     ...
 end
 
-register( callback )
+something.register( callback )
 ```
 
 An actual example of this is with [Application:registerResourceLoader](Application#registerresourceloader):
