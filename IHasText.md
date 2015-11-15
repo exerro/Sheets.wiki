@@ -4,7 +4,7 @@ The IHasText interface targets subclasses of [[Sheet]] that draw plain colour, w
 
 ## Variables
 
-### text
+#### text
 
 `IHasText.text` - `string`
 
@@ -12,7 +12,7 @@ The text shown by the object.
 
 ## Methods
 
-### autoHeight()
+#### autoHeight()
 
 > This method is [chainable](Documentation-Style-Guidelines#chainable-methods).
 
@@ -20,9 +20,9 @@ The text shown by the object.
 IHasText:autoHeight()
 ```
 
-Sets the height of the object to what is required to show all the text content.
+Sets the height of the object to the minimum required to show all the text content at the current width.
 
-### setText()
+#### setText()
 
 ```lua
 IHasText:setText( string text )
@@ -30,7 +30,7 @@ IHasText:setText( string text )
 
 Sets the text of the object.
 
-### wrapText()
+#### wrapText()
 
 ```lua
 IHasText:wrapText( bool ignoreHeight = false )
@@ -38,7 +38,7 @@ IHasText:wrapText( bool ignoreHeight = false )
 
 Word-wraps the text, ignoring the height limit if `ignoreHeight` is `true`.
 
-### drawText()
+#### drawText()
 
 ```
 IHasText:drawText( string state )
