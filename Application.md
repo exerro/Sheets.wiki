@@ -2,6 +2,12 @@
 
 The Application class contains [[Screen]]s, which in turn contain all the graphical components on the screen. It is the root node of any program.
 
+## Constructor
+
+```lua
+Application( string name, string path = name )
+```
+
 ## Callbacks
 
 ### onUpdate()
@@ -26,13 +32,13 @@ Called when the Application loads before being run.
 
 `Application.name` - `string`
 
-The name of the Application. Not currently used.
+The name of the Application.
 
 ### path
 
 `Application.path` - `string`
 
-The path to Application files. Not currently used.
+The path to Application files.
 
 ### terminateable
 
@@ -47,6 +53,47 @@ Specifies whether the Application should stop upon receiving a terminate event.
 `true` when the Application is running, `false` when not.
 
 ## Methods
+
+### registerResourceLoader()
+
+```lua
+Application:registerResourceLoader( string type, function loader )
+```
+
+Registers a loader to be used with the resource type given.
+
+### unregisterResourceLoader()
+
+
+```lua
+Application:unregisterResourceLoader( string type )
+```
+
+Unregisters the loader from the resource type given.
+
+### registerFileExtension()
+
+```lua
+Application:registerFileExtension( string extension, string type )
+```
+
+Registers an extension to be associated with a type. If [Application:loadResource()](#loadresource) is not given a type, its type will be inferred from its extension.
+
+### unregisterFileExtension()
+
+```lua
+Application:unregisterFileExtension( string extension )
+```
+
+Unregisters a file extension.
+
+### loadResource()
+
+```lua
+data = Application:loadResource( string resource, optional string type )
+```
+
+Loads a resource, looking in the application path and root. If `type` is not given, it will be inferred from the extension of the resource.
 
 ### isKeyPressed()
 
