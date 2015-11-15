@@ -4,7 +4,7 @@ The parameters library is a small utility to help with type checking function pa
 
 ## Functions
 
-### check()
+#### check()
 
 ```lua
 parameters.check( number argc, ... )
@@ -13,7 +13,7 @@ parameters.check( number argc, ... )
 Throws an `IncorrectParameterException` when `vararg` does not match the expected pattern.
 > Explanation below.
 
-### checkConstructor()
+#### checkConstructor()
 
 ```lua
 parameters.checkConstructor( Class class, number argc, ... )
