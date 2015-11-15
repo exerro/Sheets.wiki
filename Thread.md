@@ -13,7 +13,7 @@ Thread( function f, ... )
 
 ## Variables
 
-### running
+#### running
 
 `Thread.running` - `boolean`
 
@@ -21,7 +21,7 @@ Whether the thread has not finished and not been stopped.
 
 ## Methods
 
-### stop()
+#### stop()
 
 ```lua
 Thread:stop()
@@ -29,7 +29,7 @@ Thread:stop()
 
 Stops the thread from running.
 
-### restart()
+#### restart()
 
 ```lua
 Thread:restart()
@@ -37,7 +37,7 @@ Thread:restart()
 
 Starts the thread over.
 
-### resume()
+#### resume()
 
 ```lua
 Thread:resume( string event, ... )
