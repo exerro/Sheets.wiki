@@ -40,7 +40,7 @@ Word-wraps the text, ignoring the height limit if `ignoreHeight` is `true`.
 
 #### drawText()
 
-```
+```Lua
 IHasText:drawText( string state )
 ```
 
