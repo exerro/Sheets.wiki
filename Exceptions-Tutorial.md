@@ -2,20 +2,23 @@
 
 ### Overview
 
-For ease later on, Sheets works with a custom exception system. Rather than just throwing a plain-old-Lua error, it uses an OOP approach as well. This is where the [[Exception]] class comes in.
+Sheets includes a custom error handling system. Rather than just throwing a plain-old-Lua error, it uses an OOP approach as well. This is where the [[Exception]] class comes in.
 
-When an exception is thrown, it is done like either of these:
+An exception can be thrown in two similar ways:
 
-```lua
+```Lua
+-- Throw the exception XException
 Exception.throw( XException( ... ) )
+
+-- The following syntax has the same effect
 Exception.throw( XException, ... )
 ```
 
 ### Tracebacks
 
-Exceptions contain what is called a 'stack traceback'. This is a list of all the bits of code where it was called from. An example stack traceback might look like this:
+Exceptions contain what is called a 'stack traceback'. This is a list of all the bits of code (their location and line number) through which the exception had to 'travel'. An example stack traceback might look like this:
 
-```lua
+```Lua
 {
     "lib:27";
     "main:21";
@@ -28,13 +31,18 @@ This allows you to easily track down where the exception was thrown from, and ex
 
 ### Catching exceptions
 
-You cannot catch an exception with a simple `pcall()`. You must use `Exception.try()`. Its syntax is as follows:
+Since exceptions are technically not errors, you cannot handle them with `pcall()` or `xpcall()`. Instead, `Exception.try()` is used to emulate a [try&catch statement](https://en.wikipedia.org/wiki/Exception_handling_syntax). Its syntax in Sheets is as follows:
 
-```lua
+```Lua
 Exception.try (f) {
-    Exception.catch (XException) (handler);
-    Exception.catch "YException" (handler);
-    Exception.default (handler);
+    -- Catch the exception of type XException using handler1
+    Exception.catch (XException) (handler1);
+
+    -- If the exception isn't an XException, try catching YException with handler2
+    Exception.catch "YException" (handler2);
+
+    -- If the exception didn't match any of the above, default to handler3
+    Exception.default (handler3);
 }
 ```
 
@@ -44,11 +52,13 @@ A catch will match if the exception thrown is of the same type as the one the ca
 
 ### Custom exceptions
 
-You can make custom exception types like this:
+Exceptions are in fact standard classes. Creating new exception types is as easy as extending the base `Exception` class:
 
-```lua
+```Lua
+-- Create a new empty class MyCustomException that inherits behaviour from Exception
 class "MyCustomException" extends "Exception"
 
+-- The constructor for our newly created class
 function MyCustomException:MyCustomException( ... )
     return self:Exception( "MyCustomException", ... )
 end
@@ -56,33 +66,39 @@ end
 
 You would then be able to use `MyCustomException` as an exception type, and throw exceptions like:
 
-```lua
+```Lua
 Exception.throw( MyCustomException( ... ) )
 ```
 
 and
 
-```lua
+```Lua
 Exception.throw( MyCustomException, ... )
 ```
 
 ### Catch handlers
 
-Using the try-catch system, you can control what code is executed based on the exception. For example, you might want to catch a [[IncorrectConstructorException]] and write anything else to a file. To do this, you could use:
+Using the try&catch statement, you can control what code is executed based on the exception. For example, you might want to catch an [[IncorrectConstructorException]] and write anything else to a file. To do this, you could use:
 
-```lua
-local function writelog( exception )
-    local h = fs.open( "log", "a" )
+```Lua
+local function saveExceptionToLogFile( exception )
+    -- Open a log file in append mode and save the exception data
+    local h = fs.open( "log.txt", "a" )
     h.writeLine( tostring( exception ) )
     h.close()
 end
 
-local function err( exception )
+local function errorWithException( exception )
+    -- Simply error with the exception data
     error( tostring( exception ), 0 )
 end
 
+-- Try running function f
 Exception.try (f) {
-    Exception.catch (IncorrectConstructorException) (err);
-    Exception.default (writelog)
+    -- In case of an IncorrectConstructorException, call errorWithException
+    Exception.catch (IncorrectConstructorException) (errorWithException);
+
+    -- Otherwise call saveExceptionToLogFile
+    Exception.default (saveExceptionToLogFile)
 }
 ```
