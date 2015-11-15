@@ -19,7 +19,7 @@ The event enumeration contains the values associated with various events, such a
 
 ## Macros
 
-> Note, these are for use with Annex **only**.
+> Note, these are for use when [custom-building Sheets](Building-Sheets) **only**.
 
 - Mouse Down - `SHEETS_EVENT_MOUSE_DOWN`
 - Mouse Up - `SHEETS_EVENT_MOUSE_UP`
