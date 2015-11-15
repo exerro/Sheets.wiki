@@ -74,9 +74,9 @@ Usage example
 
 Description of overload
 
-## Variables
+## Properties
 
-#### Variable name
+#### Property name
 
 `Class.variable` - `type` or [link to custom class type]
 
@@ -92,9 +92,9 @@ typed return = Class:method( typed parameters )
 
 Description of method.
 
-## Static variables
+## Static properties
 
-#### Variable name
+#### Property name
 
 `Class.variable` - `type` or [link to custom class type]
 
