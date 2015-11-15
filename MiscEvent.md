@@ -1,4 +1,4 @@
-# KeyboardEvent Class
+# MiscEvent Class
 
 The MiscEvent is used to pass non interactive events to [[Sheet]]s, like `modem_message` events.
 
