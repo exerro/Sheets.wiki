@@ -2,6 +2,8 @@
 
 The KeyboardEvent is used to pass key (up and down) events to [[Sheet]]s.
 
+#### Extends [[Event]]
+
 ## Constructor
 
 Event creation is handled internally by [[Application]].
