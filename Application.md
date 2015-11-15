@@ -1,10 +1,10 @@
-# Application class.
+# Application class
 
 The Application class contains [[Screen]]s, which in turn contain all the graphical components on the screen. It is the root node of any program.
 
 ## Constructor
 
-```lua
+```Lua
 Application( string name, string path = name )
 ```
 
@@ -12,15 +12,15 @@ Application( string name, string path = name )
 
 ### onUpdate()
 
-```
-Application:onUpdate( number dt )
+```Lua
+Application:onUpdate( number deltaTime )
 ```
 
 Called when the Application updates.
 
 ### onLoad()
 
-```
+```Lua
 Application:onLoad()
 ```
 
@@ -56,7 +56,7 @@ Specifies whether the Application should stop upon receiving a terminate event.
 
 ### registerResourceLoader()
 
-```lua
+```Lua
 Application:registerResourceLoader( string type, function loader )
 ```
 
@@ -65,7 +65,7 @@ Registers a loader to be used with the resource type given.
 ### unregisterResourceLoader()
 
 
-```lua
+```Lua
 Application:unregisterResourceLoader( string type )
 ```
 
@@ -73,7 +73,7 @@ Unregisters the loader from the resource type given.
 
 ### registerFileExtension()
 
-```lua
+```Lua
 Application:registerFileExtension( string extension, string type )
 ```
 
@@ -81,7 +81,7 @@ Registers an extension to be associated with a type. If [Application:loadResourc
 
 ### unregisterFileExtension()
 
-```lua
+```Lua
 Application:unregisterFileExtension( string extension )
 ```
 
@@ -89,7 +89,7 @@ Unregisters a file extension.
 
 ### loadResource()
 
-```lua
+```Lua
 data = Application:loadResource( string resource, optional string type )
 ```
 
@@ -97,7 +97,7 @@ Loads a resource, looking in the application path and root. If `type` is not giv
 
 ### isKeyPressed()
 
-```
+```Lua
 boolean pressed = Application:isKeyPressed( string key )
 ```
 
@@ -105,7 +105,7 @@ Returns whether the user is holding the key given.
 
 ### addScreen()
 
-```
+```Lua
 Screen screen = Application:addScreen()
 ```
 
@@ -113,7 +113,7 @@ Adds a blank [[Screen]] to the Application.
 
 ### removeScreen()
 
-```
+```Lua
 Application:removeScreen( Screen screen )
 ```
 
@@ -121,7 +121,7 @@ Removes a screen from the Application.
 
 ### stop()
 
-```
+```Lua
 Application:stop()
 ```
 
@@ -129,7 +129,7 @@ Stops the Application from running (exiting `Application:run()`)
 
 ### run()
 
-```
+```Lua
 Application:run()
 ```
 
@@ -139,7 +139,7 @@ Runs the Application, calling `load()` at the beginning, and catching exceptions
 
 > This is an internal callback.
 
-```
+```Lua
 Application:event( string event, ... )
 ```
 
@@ -149,7 +149,7 @@ Used to pass CC formatted events to child Screens.
 
 > This is an internal callback.
 
-```
+```Lua
 Application:draw()
 ```
 
@@ -159,7 +159,7 @@ Used to draw child Screens.
 
 > This is an internal callback.
 
-```
+```Lua
 Application:update()
 ```
 
@@ -169,7 +169,7 @@ Used to update child Screens, while getting the `dt` using `timer.getDelta()`.
 
 > This is an internal callback.
 
-```
+```Lua
 Application:load()
 ```
 
