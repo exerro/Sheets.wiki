@@ -10,7 +10,7 @@ IAnimation:IAnimation()
 
 ## Methods
 
-### addAnimation()
+#### addAnimation()
 
 ```Lua
 Animation animation = IAnimation:addAnimation( string label, function setter, Animation animation )
@@ -20,7 +20,7 @@ Adds an animation to be updated by the object. `label` should be a unique descri
 
 This returns the animation given.
 
-### stopAnimation()
+#### stopAnimation()
 
 ```Lua
 Animation animation = IAnimation:stopAnimation( string label )
@@ -28,7 +28,7 @@ Animation animation = IAnimation:stopAnimation( string label )
 
 Stops the animation with the given label.
 
-### updateAnimations()
+#### updateAnimations()
 
 ```Lua
 IAnimation:updateAnimations( number deltaTime )
