@@ -22,7 +22,7 @@ parameters.checkConstructor( Class class, number argc, ... )
 
 ---
 
-Both these functions take `argc`, which is the number of arguments the function being checked expects. `checkConstructor()` also takes the Class of the instance which is being constructed.
+Both these functions are used to check arguments that are passed to a function. If the argument types are incorrect, they throw an exception. They take `argc`, which is the number of arguments the function being checked expects. `checkConstructor()` also takes the Class of the instance which is being constructed.
 
 The `...` are the arguments passed to the function being checked, and should be in triplets like this: `string name, string/Class type, value`. For example, if a function takes a number `x`, you could use:
 
