@@ -1,6 +1,4 @@
-Here is the documentation for everything that makes Sheets.
-
-[[Some notes on documentation]].
+Here is the documentation for everything that makes Sheets. It's worth reading through the [[Documentation Style Guidelines]] first.
 
 ## Libraries
 
