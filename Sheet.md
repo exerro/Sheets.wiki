@@ -17,7 +17,7 @@ Sheet( number x, number y, number width, number height )
 
 ## Callbacks
 
-### onParentResized()
+#### onParentResized()
 
 ```
 Sheet:onParentResized()
@@ -25,7 +25,7 @@ Sheet:onParentResized()
 
 Called when the Sheet's parent resizes.
 
-### onMouseEvent()
+#### onMouseEvent()
 
 ```
 Sheet:onMouseEvent( MouseEvent event )
@@ -33,7 +33,7 @@ Sheet:onMouseEvent( MouseEvent event )
 
 Called when the Sheet gets a mouse event.
 
-### onKeyboardEvent()
+#### onKeyboardEvent()
 
 ```
 Sheet:onKeyboardEvent( KeyboardEvent event )
@@ -41,7 +41,7 @@ Sheet:onKeyboardEvent( KeyboardEvent event )
 
 Called when the Sheet gets a keyboard event (and has the `handlesKeyboard` property).
 
-### onTextEvent()
+#### onTextEvent()
 
 ```
 Sheet:onTextEvent( TextEvent event )
@@ -49,7 +49,7 @@ Sheet:onTextEvent( TextEvent event )
 
 Called when the Sheet gets a mouse event (and has the `handlesText` property).
 
-### onUpdate()
+#### onUpdate()
 
 ```
 Sheet:onUpdate( number dt )
@@ -57,7 +57,7 @@ Sheet:onUpdate( number dt )
 
 Called when the Sheet updates.
 
-### onPreDraw()
+#### onPreDraw()
 
 ```
 Sheet:onPreDraw()
@@ -65,7 +65,7 @@ Sheet:onPreDraw()
 
 Called before the Sheet draws its children.
 
-### onPostDraw()
+#### onPostDraw()
 
 ```
 Sheet:onPostDraw()
@@ -75,85 +75,85 @@ Called after the Sheet draws its children.
 
 ## Variables
 
-### x
+#### x
 
 `Sheet.x` - `number`
 
 The X position of the Sheet, based at `0`.
 
-### y
+#### y
 
 `Sheet.y` - `number`
 
 The Y position of the Sheet, based at `0`.
 
-### z
+#### z
 
 `Sheet.z` - `number`
 
 The Z position of the Sheet, based at `0`.
 
-### id
+#### id
 
 `Sheet.id` - `string`
 
 The ID of the Sheet.
 
-### style
+#### style
 
 `Sheet.style` - [[Style]]
 
 The unique Style of the Sheet.
 
-### parent
+#### parent
 
 `Sheet.parent` - `nil`, [[Sheet]], or [[Screen]]
 
 The Sheet's parent. See [[Object Structure Tutorial]].
 
-### canvas
+#### canvas
 
 `Sheet.canvas` - [[DrawingCanvas]]
 
 The canvas holding the Sheet's graphical content.
 
-### changed
+#### changed
 
 `Sheet.changed` - `boolean`
 
 Whether the Sheet has changes to draw.
 
-### handlesKeyboard
+#### handlesKeyboard
 
 `Sheet.handlesKeyboard` - `boolean`
 
 Whether the Sheet should get keyboard events.
 
-### handlesText
+#### handlesText
 
 `Sheet.handlesText` - `boolean`
 
 Whether the Sheet should get text events.
 
-### cursor_active
+#### cursor_active
 
 `Sheet.cursor_active` - `boolean`
 
 Whether the Sheet has its cursor blink enabled.
 
-### cursor_colour
+#### cursor_colour
 
 `Sheet.cursor_colour` - `number`
 
 The colour of the cursor, if present.
 
-### cursor_x
+#### cursor_x
 
 `Sheet.cursor_x` - `number`
 
 The X position of the cursor, if present.
 
-### cursor_y
+#### cursor_y
 
 `Sheet.cursor_y` - `number`
 
@@ -161,9 +161,9 @@ The Y position of the cursor, if present.
 
 ## Methods
 
-### setX()
+#### setX()
 
-> This method is [chainable](Some-notes-on-documentation#chainable-methods).
+> This method is [chainable](Documentation-Style-Guidelines#chainable-methods).
 
 ```
 Sheet:setX( number x )
@@ -171,9 +171,9 @@ Sheet:setX( number x )
 
 Sets the X position of the Sheet, and tells its parent to redraw.
 
-### setY()
+#### setY()
 
-> This method is [chainable](Some-notes-on-documentation#chainable-methods).
+> This method is [chainable](Documentation-Style-Guidelines#chainable-methods).
 
 ```
 Sheet:setY( number y )
@@ -181,9 +181,9 @@ Sheet:setY( number y )
 
 Sets the Y position of the Sheet, and tells its parent to redraw.
 
-### setZ()
+#### setZ()
 
-> This method is [chainable](Some-notes-on-documentation#chainable-methods).
+> This method is [chainable](Documentation-Style-Guidelines#chainable-methods).
 
 ```
 Sheet:setZ( number z )
@@ -191,9 +191,9 @@ Sheet:setZ( number z )
 
 Sets the Z position of the Sheet, and tells its parent to redraw.
 
-### setID()
+#### setID()
 
-> This method is [chainable](Some-notes-on-documentation#chainable-methods).
+> This method is [chainable](Documentation-Style-Guidelines#chainable-methods).
 
 ```
 Sheet:setID( string id )
@@ -201,9 +201,9 @@ Sheet:setID( string id )
 
 Sets the ID of the Sheet.
 
-### setStyle()
+#### setStyle()
 
-> This method is [chainable](Some-notes-on-documentation#chainable-methods).
+> This method is [chainable](Documentation-Style-Guidelines#chainable-methods).
 
 ```
 Sheet:setStyle( Style style, boolean children = false )
@@ -211,9 +211,9 @@ Sheet:setStyle( Style style, boolean children = false )
 
 Sets the style of the Sheet, and of children sheets if `children` is `true`.
 
-### setParent()
+#### setParent()
 
-> This method is [chainable](Some-notes-on-documentation#chainable-methods).
+> This method is [chainable](Documentation-Style-Guidelines#chainable-methods).
 
 ```
 Sheet:setParent( Sheet/Screen/nil parent )
@@ -221,7 +221,7 @@ Sheet:setParent( Sheet/Screen/nil parent )
 
 Sets the parent of the Sheet.
 
-### remove()
+#### remove()
 
 ```
 Sheet:remove()
@@ -229,7 +229,7 @@ Sheet:remove()
 
 Removes the Sheet from its parent, returning itself if had a parent to be removed from.
 
-### isVisible()
+#### isVisible()
 
 ```
 boolean visible = Sheet:isVisible()
@@ -237,9 +237,9 @@ boolean visible = Sheet:isVisible()
 
 Returns whether the Sheet is visible inside its parent's canvas (doesn't take overlapping elements into account).
 
-### bringToFront()
+#### bringToFront()
 
-> This method is [chainable](Some-notes-on-documentation#chainable-methods).
+> This method is [chainable](Documentation-Style-Guidelines#chainable-methods).
 
 ```
 Sheet:bringToFront()
@@ -247,9 +247,9 @@ Sheet:bringToFront()
 
 Brings the Sheet in front of all other sheets with the same Z value and the same parent.
 
-### setChanged()
+#### setChanged()
 
-> This method is [chainable](Some-notes-on-documentation#chainable-methods).
+> This method is [chainable](Documentation-Style-Guidelines#chainable-methods).
 
 ```
 Sheet:setChanged( boolean state = true )
@@ -257,9 +257,9 @@ Sheet:setChanged( boolean state = true )
 
 Tells the Sheet (and its parent) that it needs to redraw.
 
-### setCursorBlink()
+#### setCursorBlink()
 
-> This method is [chainable](Some-notes-on-documentation#chainable-methods).
+> This method is [chainable](Documentation-Style-Guidelines#chainable-methods).
 
 ```
 Sheet:setCursorBlink( number x, number y, number colour = WHITE )
@@ -267,9 +267,9 @@ Sheet:setCursorBlink( number x, number y, number colour = WHITE )
 
 Sets the Sheet's internal cursor blink, causing a redraw.
 
-### resetCursorBlink()
+#### resetCursorBlink()
 
-> This method is [chainable](Some-notes-on-documentation#chainable-methods).
+> This method is [chainable](Documentation-Style-Guidelines#chainable-methods).
 
 ```
 Sheet:resetCursorBlink()
@@ -277,7 +277,7 @@ Sheet:resetCursorBlink()
 
 Disables the Sheet's internal cursor blink, causing a redraw.
 
-### update()
+#### update()
 
 ```
 Sheet:update( number dt )
@@ -285,7 +285,7 @@ Sheet:update( number dt )
 
 Updates the Sheet and its animations.
 
-### draw()
+#### draw()
 
 ```
 Sheet:draw()
@@ -293,7 +293,7 @@ Sheet:draw()
 
 Redraws the Sheet if it has changed.
 
-### handle()
+#### handle()
 
 ```
 Sheet:handle( Event event )
