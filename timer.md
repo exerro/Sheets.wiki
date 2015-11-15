@@ -4,7 +4,7 @@ The timer library adds in methods for queuing timers and getting the time betwee
 
 ## Functions
 
-### new()
+#### new()
 
 ```
 number CCID = timer.new( number time )
@@ -12,7 +12,7 @@ number CCID = timer.new( number time )
 
 Returns the ComputerCraft timer ID of a timer that will fire in `time` seconds, while avoiding the duplication of timers (so preferred to `os.startTimer()`).
 
-### queue()
+#### queue()
 
 ```
 number ID = timer.queue( number time, function response )
@@ -20,7 +20,7 @@ number ID = timer.queue( number time, function response )
 
 Queues a function `response` to be called in `time` seconds, returning the ID of the timer so it can be cancelled.
 
-### cancel()
+#### cancel()
 
 ```
 timer.cancel( number ID )
@@ -28,7 +28,7 @@ timer.cancel( number ID )
 
 Cancels a timer started with `queue()`.
 
-### update()
+#### update()
 
 ```
 timer.update( number CCID )
