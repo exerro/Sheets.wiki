@@ -6,7 +6,9 @@ The Button is a clickable object with word wrapped text (default centre aligned)
 
 ## Constructor
 
-`Button( number x, number y, number width, number height, string text )`
+```lua
+Button( number x, number y, number width, number height, string text )
+```
 
 ## Implements
 
