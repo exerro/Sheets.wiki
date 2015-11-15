@@ -15,6 +15,7 @@ Here is the documentation for everything that makes Sheets. It's worth reading t
 * [[Screen]]
 * [[Sheet]]
 * [[Style]]
+* [[Thread]]
 
 #### Elements
 
@@ -49,6 +50,8 @@ Here is the documentation for everything that makes Sheets. It's worth reading t
 * [[Exception]]
 * [[IncorrectConstructorException]]
 * [[IncorrectParameterException]]
+* [[ResourceLoadException]]
+* [[ThreadRuntimeException]]
 
 ## Interfaces
 
