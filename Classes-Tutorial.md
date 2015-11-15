@@ -1,6 +1,6 @@
 # Classes Tutorial
 
-##### This article supposes that you are already more or less familiar with [object-oriented programming](https://en.wikipedia.org/wiki/Object-oriented_programming). If not, please read the [required terminology](Required-Terminology) in order to fully understand this tutorial.
+##### This article supposes that you are already more or less familiar with [object-oriented programming](https://en.wikipedia.org/wiki/Object-oriented_programming). If not, please read the [[Terminology]] in order to fully understand this tutorial.
 ### Overview
 
 A class is a table that contains a bunch of variables and functions. Using Lua's metatable functionality, classes behave in special ways, for example, you can call them to create an instance.
