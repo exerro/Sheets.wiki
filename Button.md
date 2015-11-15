@@ -23,13 +23,13 @@ Button( number x, number y, number width, number height, string text )
 
 ## Implements
 
-[[IHasText]]
+* [[IHasText]]
 
 ## Callbacks
 
 > Note, this element uses the `onPreDraw()` and `onMouseEvent()` callbacks of [[Sheet]].
 
-### onClick()
+#### onClick()
 
 ```lua
 Button:onClick( number button, number x, number y )
@@ -37,7 +37,7 @@ Button:onClick( number button, number x, number y )
 
 Called when the button is clicked.
 
-### onHold()
+#### onHold()
 
 ```lua
 onHold( number button, number x, number y )
