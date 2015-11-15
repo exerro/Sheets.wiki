@@ -6,7 +6,7 @@ Here is the documentation for everything that makes Sheets.
 
 * [[clipboard]]
 * [[timer]]
-* [[image]]
+* [[parameters]]
 
 ## Classes
 
