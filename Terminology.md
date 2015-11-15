@@ -2,6 +2,16 @@
 
 To understand the majority of [tutorials](Tutorials) on this wiki, you will need to make yourself familiar with some terminology. This page lists basic terms used throughout the articles.
 
+### General things
+
+##### sheet, element, component
+
+These describe anything you can interact with or see on the screen, for example a [[Button]] or [[Container]], and can be used interchangeably.
+
+##### parent
+
+A parent the object that contains the one being referred to. You might say "remove the button from its parent".
+
 ### Object-oriented Programming
 
 These terms relate to [object-oriented programming](https://en.wikipedia.org/wiki/Object-oriented_programming). It is very important to understand this section, since Sheets is an object-oriented framework.
@@ -12,13 +22,13 @@ An instance is an object of a class.
 
 ##### property, variable, attribute
 
-All these names refer to non-function variables of the class or instance. Throughout this wiki, we will stick with *properties*.
+All these names refer to non-function variables of a class or instance. Throughout this wiki, we will stick with *properties*.
 
 ##### method
 
 A method is a function that is used with instances and uses colon notation. An example method might be this:
 
-```Lua
+```lua
 Instance:setX( 5 )
 ```
 
@@ -33,3 +43,11 @@ A static variable or function is one that should be used with the class itself, 
 ```Lua
 Class.setCustomConstructor( constructor )
 ```
+
+##### super class
+
+A super class is one which another class inherits. See [[Inheritance Tutorial]] for more information.
+
+##### subclass / child class
+
+A subclass is one that extends another class. See [[Inheritance Tutorial]] for more information.
