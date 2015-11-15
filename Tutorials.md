@@ -25,9 +25,9 @@ It's also worth taking a look at the [[Terminology]] before reading through thes
 - [[Application and Screens Tutorial]]
 - [[What is a Sheet Tutorial]]
 - [[Coordinate System Tutorial]]
-- [[Core Elements Tutorial]]
 - [[Exceptions Tutorial]]
 - [[Callbacks Tutorial]]
+- [[Core Elements Tutorial]]
 - [[Common Problems]]
 
 ### Building Sheets
