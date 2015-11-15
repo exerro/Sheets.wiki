@@ -12,7 +12,20 @@ Default values and optional parameters are indicated like `type name = default` 
 
 ### Chainable methods
 
-If a method is 'chainable', it means it returns `self` at the end, meaning you can call another method directly after like `a:b():c()`.
+Some methods support [method chaining](https://en.wikipedia.org/wiki/Method_chaining). If a method is 'chainable', it will return `self`, meaning you can call another method directly after.
+```Lua
+-- This is really syntactic sugar but in fact helps to save space in source code files
+myObject:methodA():methodB()
+
+-- The following notation is equivalent
+myObject:methodA()
+myObject:methodB()
+
+-- Method chaining is possible because methodA() is chainable, it return the self object
+local obj = myObject:methodA()
+print( obj == myObject )
+--> true
+```
 
 ### Class documentation structure
 
