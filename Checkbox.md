@@ -22,7 +22,7 @@ Checkbox( number x, number y, boolean checked = false )
 
 > Note, this element uses the `onPreDraw()` and `onMouseEvent()` callbacks of [[Sheet]].
 
-### onToggle()
+#### onToggle()
 
 ```lua
 Checkbox:onToggle( number button, number x, number y )
@@ -30,7 +30,7 @@ Checkbox:onToggle( number button, number x, number y )
 
 Called when the checkbox is toggled.
 
-### onCheck()
+#### onCheck()
 
 ```lua
 Checkbox:onCheck()
@@ -38,7 +38,7 @@ Checkbox:onCheck()
 
 Called when the button is checked (in addition to `onToggle()`).
 
-### onUnCheck()
+#### onUnCheck()
 
 ```
 Checkbox:onUnCheck()
@@ -48,7 +48,7 @@ Called when the button is unchecked (in addition to `onToggle()`).
 
 ## Variables
 
-### checked
+#### checked
 
 `Checkbox.checked` - `boolean`
 
@@ -56,7 +56,7 @@ Whether the checkbox is checked.
 
 ## Methods
 
-### toggle()
+#### toggle()
 
 ```lua
 Checkbox:toggle()
