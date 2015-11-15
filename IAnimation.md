@@ -4,7 +4,7 @@ The IAnimation interface adds methods to handle animations of attributes of an o
 
 ## Constructor
 
-```
+```Lua
 IAnimation:IAnimation()
 ```
 
@@ -12,7 +12,7 @@ IAnimation:IAnimation()
 
 ### addAnimation()
 
-```
+```Lua
 Animation animation = IAnimation:addAnimation( string label, function setter, Animation animation )
 ```
 
@@ -22,7 +22,7 @@ This returns the animation given.
 
 ### stopAnimation()
 
-```
+```Lua
 Animation animation = IAnimation:stopAnimation( string label )
 ```
 
@@ -30,8 +30,8 @@ Stops the animation with the given label.
 
 ### updateAnimations()
 
-```
-IAnimation:updateAnimations( number dt )
+```Lua
+IAnimation:updateAnimations( number deltaTime )
 ```
 
-This is done internally in [Sheet:update()](Sheet#update) and [Screen:update()](Screen#update) Updates the animations of the object with the `dt` given.
+This is method is called internally in [Sheet:update()](Sheet#update) and [Screen:update()](Screen#update) Updates the animations of the object with the `deltaTime` given.
