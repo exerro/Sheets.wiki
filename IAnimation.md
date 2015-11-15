@@ -34,4 +34,4 @@ Stops the animation with the given label.
 IAnimation:updateAnimations( number dt )
 ```
 
-Updates the animations of the object with the `dt` given.
+This is done internally in [Sheet:update()](Sheet#update) and [Screen:update()](Screen#update) Updates the animations of the object with the `dt` given.
