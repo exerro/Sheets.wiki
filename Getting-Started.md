@@ -34,7 +34,7 @@ local application = sheets.Application()
 
 Application is a class that handles events and screens. If you want to use Sheets, you need to create an Application. Screens contain elements and draw to various terminals and monitors. By default, an Application will have a Screen object that draws to the computer screen, which is accessible as `application.screen`. In short, if you want to make things draw to the screen, add them to `application.screen`.
 
-Now, to add some things. If you've built with Annex, not all elements will be available, which is noted in [[Using Sheets with Annex]]. Otherwise, you can use every element Sheets provides. Let's make a button.
+Now, to add some things. Let's make a button.
 
 ```lua
 local button = Button( 0, 0, 20, 5, "Hello world!" )
