@@ -1,4 +1,4 @@
-# Required Terminology
+# Terminology
 
 To understand the majority of [tutorials](Tutorials) on this wiki, you will need to make yourself familiar with some terminology. This page lists basic terms used throughout the articles.
 
