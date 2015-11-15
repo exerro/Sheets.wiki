@@ -10,7 +10,7 @@ These describe anything you can interact with or see on the screen, for example 
 
 ##### parent
 
-A parent the object that contains the one being referred to. You might say "remove the button from its parent".
+A parent is the object that contains the one being referred to. You might say "remove the button from its parent".
 
 ### Object-oriented Programming
 
