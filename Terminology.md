@@ -46,8 +46,8 @@ Class.setCustomConstructor( constructor )
 
 ##### super class
 
-A super class is one which another class inherits. See [[Inheritance Tutorial]] for more information.
+A super class is one which another class inherits. See [[Inheritance Tutorial#inheritance]] for more information.
 
 ##### subclass / child class
 
-A subclass is one that extends another class. See [[Inheritance Tutorial]] for more information.
+A subclass is one that extends another class. See [[Inheritance Tutorial#inheritance]] for more information.
