@@ -48,6 +48,14 @@ child = IChildContainer:removeChild( Sheet child )
 
 Removes a child. Will return `nil` if the child was not present to begin with.
 
+### getChildren()
+
+```
+table children = IChildContainer:getChildren()
+```
+
+Returns a list of the children of the object.
+
 ### getChildById()
 
 ```
