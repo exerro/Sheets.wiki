@@ -1,9 +1,9 @@
 ### Welcome to the Sheets wiki!
 
-Sheets is a UI framework for ComputerCraft. It focusses around being easy to use, quick, and extendible.
+**Sheets** is an extendible user interface framework for [ComputerCraft](http://computercraft.info/). It is fast and easy to use while being small in size.
 
-If you're not sure what a UI framework is, it basically allows you to make graphical programs really easily. It handles events and rendering, so all you need to do is tell it what to put where and it sorts everything else out for you.
+Sheets provide a large set of graphical user interface elements ranging from [buttons](Button) to [input boxes](Input) to [image containers](Image-Container), automagically takes care of event handling, on-screen positioning of objects and multiple graphical output device management. Sheets is also fully [OOP](https://en.wikipedia.org/wiki/Object-oriented_programming), meaning that manipulation with the provided graphical elements is straightforward even for complete beginners.
 
-If you're not sure why to use Sheets, take a look at [[Why use Sheets]].
+If you're not convinced yet, take a look at [[Why use Sheets]] to see more amazing reasons on why to use this framework.
 
-If you're new and want to get started with Sheets, take a look at the [[Getting Started]] page. There is also an [example application](https://github.com/Exerro/Sheets/blob/master/example%20application/main.lua), and [[Documentation]]/[[Tutorials]].
+The [[Getting Started]] page will give you directions on creating your very first Sheets application, and from that point you can go directly to the [[Tutorials]] directory. There is also an [example application](https://github.com/Exerro/Sheets/blob/master/example%20application/main.lua) that will show you just how easy it is to get Sheets running, and the [[Documentation]] page contains more in-depth information about the available libraries.
