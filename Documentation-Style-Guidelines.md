@@ -56,7 +56,7 @@ Class( typed parameters )
 
 ## Callbacks
 
-### Callback name
+#### Callback name
 
 ```Lua
 Class:callback( typed parameters )
@@ -66,7 +66,7 @@ Description of when the callback is called.
 
 ## Operator overloads
 
-### Overload metamethod
+#### Overload metamethod
 
 ```Lua
 Usage example
@@ -76,7 +76,7 @@ Description of overload
 
 ## Variables
 
-### Variable name
+#### Variable name
 
 `Class.variable` - `type` or [link to custom class type]
 
@@ -84,7 +84,7 @@ Description of variable.
 
 ## Methods
 
-### Method name
+#### Method name
 
 ```Lua
 typed return = Class:method( typed parameters )
@@ -94,7 +94,7 @@ Description of method.
 
 ## Static variables
 
-### Variable name
+#### Variable name
 
 `Class.variable` - `type` or [link to custom class type]
 
@@ -102,7 +102,7 @@ Description of static variable.
 
 ## Static functions
 
-### Function name
+#### Function name
 
 ```Lua
 typed return = Class.function( typed parameters )
