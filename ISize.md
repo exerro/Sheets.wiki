@@ -22,9 +22,9 @@ The height of the object.
 
 ### setWidth()
 
-> This function is [chainable](Some-notes-on-documentation#chainable-methods).
+> This method is [chainable](Some-notes-on-documentation#chainable-methods).
 
-```
+```Lua
 ISize:setWidth( number width )
 ```
 
@@ -32,9 +32,9 @@ Sets the width of the object and updates its canvas.
 
 ### setHeight()
 
-> This function is [chainable](Some-notes-on-documentation#chainable-methods).
+> This method is [chainable](Some-notes-on-documentation#chainable-methods).
 
-```
+```Lua
 ISize:setHeight( number height )
 ```
 
