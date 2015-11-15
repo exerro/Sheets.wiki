@@ -2,6 +2,8 @@ Here are a collection of tutorials to help you use Sheets.
 
 If you haven't downloaded Sheets yet, take a look at [[Getting Started]].
 
+It's also worth taking a look at the [[Terminology]] before reading through these.
+
 ## Contents
 
 * [Sheets fundamentals.](#sheets-fundamentals)
