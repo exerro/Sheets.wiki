@@ -2,9 +2,7 @@
 
 First of all, you'll want to download Sheets.
 
-If you're using [Annex](https://www.github.com/Exerro/Annex), you'll want to download the `src` folder under the name `sheets`, as well as the [graphics library](https://github.com/Exerro/CC-Graphics-Library) under the name `graphics`. See [[Using Sheets with Annex]].
-
-Otherwise, you'll need to decide whether you want to use it as an API or a library. The only difference here is that if you use the library version, you can keep `sheets` local, rather than having it added to `_G`. Download the respective file from the [builds](https://github.com/Exerro/Sheets/tree/master/builds) folder.
+If you're building Sheets yourself, take a look at [[Building Sheets]]. Otherwise, you'll need to decide whether you want to use it as an API or a library. The only difference here is that if you use the library version, you can keep `sheets` local, rather than having it added to `_G`. Download the respective file from the [builds](https://github.com/Exerro/Sheets/tree/master/builds) folder.
 
 ##### API
 
