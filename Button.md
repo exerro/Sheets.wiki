@@ -2,17 +2,7 @@
 
 The Button is a clickable object with word wrapped text (default centre aligned).
 
-### Extends [[Sheet]]
-
-## Constructor
-
-```lua
-Button( number x, number y, number width, number height, string text )
-```
-
-## Implements
-
-[[IHasText]]
+#### Extends [[Sheet]]
 
 #### Style options
 
@@ -24,6 +14,16 @@ Button( number x, number y, number width, number height, string text )
 - `horizontal-alignment.pressed` - The horizontal alignment when pressed.
 - `vertical-alignment` - The vertical alignment.
 - `vertical-alignment.pressed` - The vertical alignment when pressed.
+
+## Constructor
+
+```lua
+Button( number x, number y, number width, number height, string text )
+```
+
+## Implements
+
+[[IHasText]]
 
 ## Callbacks
 
