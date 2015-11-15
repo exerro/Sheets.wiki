@@ -73,16 +73,6 @@ Sheet:onPostDraw()
 
 Called after the Sheet draws its children.
 
-## Operator Overloads
-
-### __add
-
-```
-Sheet X = Screen + Sheet X
-```
-
-Alias for [addChild()](IChildContainer#addchild). Adds a Sheet to the Screen and returns it.
-
 ## Variables
 
 ### x
