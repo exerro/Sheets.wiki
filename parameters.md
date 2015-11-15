@@ -10,7 +10,7 @@ The parameters library is a small utility to help with type checking function pa
 parameters.check( number argc, ... )
 ```
 
-Throws an IncorrectParameterException when vararg does not match the expected pattern.
+Throws an `IncorrectParameterException` when `vararg` does not match the expected pattern.
 > Explanation below.
 
 ### checkConstructor()
@@ -19,7 +19,7 @@ Throws an IncorrectParameterException when vararg does not match the expected pa
 parameters.checkConstructor( Class class, number argc, ... )
 ```
 
-Throws an IncorrectConstructorException when vararg does not match the expected pattern.
+Throws an `IncorrectConstructorException` when `vararg` does not match the expected pattern.
 > Explanation below.
 
 ---
