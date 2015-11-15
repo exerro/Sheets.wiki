@@ -10,11 +10,11 @@ See [field names](#field-names).
 Style( Instance object )
 ```
 
-A Style should be initialised with the object it refers to.
+A Style should be initialised with the object it refers to. This can be changed later with [clone()](#clone).
 
 ## Methods
 
-### clone()
+#### clone()
 
 ```
 Style copy = Style:clone()
@@ -22,7 +22,7 @@ Style copy = Style:clone()
 
 Returns a style identical to the one being operated on. Changed made to one will not affect the other.
 
-### setField()
+#### setField()
 
 > This function is chainable.
 
@@ -32,7 +32,7 @@ Style:setField( string field, value )
 
 Sets the value of a [field](#field-names) for the style, invoking its object's `setChanged()` function.
 
-### getField()
+#### getField()
 
 ```
 value = Style:getField( string field )
@@ -42,7 +42,7 @@ Returns the value of a [field](#field-names) for the style.
 
 ## Static functions
 
-### addToTemplate()
+#### addToTemplate()
 
 ```
 Style.addToTemplate( Class class, table fields )
