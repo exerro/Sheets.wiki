@@ -6,7 +6,7 @@ The KeyboardEvent is used to pass key (up and down) events to [[Sheet]]s.
 
 ## Constructor
 
-Event creation is handled internally by [[Application]].
+> Event creation is handled internally by [[Application]].
 
 ```lua
 KeyboardEvent( Event enum event, string key, table held )
