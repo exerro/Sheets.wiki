@@ -1,20 +1,21 @@
 ### Downloading Sheets
 
-First of all, you'll want to download Sheets.
+Getting Sheets is easy. Have a look at the [builds](https://github.com/Exerro/Sheets/tree/master/builds) folder and pick the one that suits you best. There are two ways you can load Sheets into your environment, either as an API (via `os.loadAPI`) or as a local library (using `dofile`). We recommend the latter, as using `dofile` means that you can use any file name for the library itself, you don't pollute the global environment and accessing the local table is slightly more efficient.
 
-If you're building Sheets yourself, take a look at [[Building Sheets]]. Otherwise, you'll need to decide whether you want to use it as an API or a library. The only difference here is that if you use the library version, you can keep `sheets` local, rather than having it added to `_G`. Download the respective file from the [builds](https://github.com/Exerro/Sheets/tree/master/builds) folder.
+Grab the "lib.lua" [build](https://github.com/Exerro/Sheets/tree/master/builds). Then simply load Sheets using this snippet:
+```Lua
+-- "/path/to/your/lib.lua" can also be a relative path. It doesn't really matter 
+-- what the file name is, since you are defining the library through the local variable.
+local sheets = dofile "/path/to/your/lib.lua"
+```
 
-##### API
-
-```lua
+If you'd really like to stick with the monstrous `loadAPI`, download the api.lua [build](https://github.com/Exerro/Sheets/tree/master/builds). Then you have to rename the file to "sheets" (without an extension!), put it in the exact same folder as your code is and finally use this piece of code:
+```Lua
+-- Notice that "sheets" cannot be a full path. You also can't use an extension here.
 os.loadAPI "sheets"
 ```
 
-##### library
-
-```lua
-local sheets = dofile "sheets"
-```
+If you'd like to build Sheets yourself (for example if you won't use all the interface elements or other parts of the framework), learn how over at [[Building Sheets]].
 
 ### Making an application
 
@@ -26,9 +27,9 @@ Application
         Element
 ```
 
-First, you can create an [[Application]], like this:
+First, you have to create an [[Application]], like this:
 
-```lua
+```Lua
 local application = sheets.Application()
 ```
 
@@ -36,26 +37,29 @@ Application is a class that handles events and screens. If you want to use Sheet
 
 Now, to add some things. Let's make a button.
 
-```lua
+```Lua
 local button = Button( 0, 0, 20, 5, "Hello world!" )
 ```
 
-This, however, won't draw. It's floating around in a void, and won't do anything. To add it to the screen, you do this:
+This, however, won't draw. The button is floating around in a void, and won't do anything. To add it to the screen, you need to do this:
 
-```lua
+```Lua
 application.screen:addChild( button )
 ```
 
 As this is fairly verbose, it can be shortened to either of the following lines:
 
-```lua
+```Lua
+-- This is a nicer way to create buttons
 local button = application.screen:addChild( Button( 0, 0, 20, 5, "Hello world!" ) )
+
+-- And this is Exerro's syntactic sugar! Neat, eh?
 local button = application.screen + Button( 0, 0, 20, 5, "Hello world!" )
 ```
 
 Now, just to make things fancy, let's give the button an `onClick` callback. Callbacks are just functions that are called when something happens, for example, when the button is clicked. This way, there is no need to constantly poll for events, as the callback is invoked (called) automatically.
 
-```lua
+```Lua
 function button:onClick()
     application:stop()
 end
@@ -63,25 +67,33 @@ end
 
 All that's left now is running the application. This will begin a loop that handles events and rendering, and is just one line:
 
-```lua
+```Lua
 application:run()
 ```
 
-In total, the code is as follows:
+This is the complete code for your starter application:
 
-```lua
-local sheets = dofile "sheets"
+```Lua
+-- The best way to load Sheets
+local sheets = dofile "Sheets.lua"
 
+-- Create our application
 local application = sheets.Application()
+-- Add a button directly to our application screen
 local button = application.screen + Button( 0, 0, 20, 5, "Hello world!" )
 
 function button:onClick()
+    -- If we click the button, stop the application from running
     application:stop()
 end
 
+-- And finally launch our new top product!
+-- Notice that we need no loop here, Sheets handles that for us
 application:run()
 ```
 
-That will make a button at the top, left of the screen which stops the application from running when clicked.
+That will make a button at the top, left of the screen with the text "Hello world!" on it which stops the application from running when clicked.
 
-From here, the [[Tutorials]] would be a good place to start, and for a more specific reference, see the [[Documentation]].
+You've just created *your first Sheets Application*! How does that feel? Was it difficult? If you didn't understand something in this tutorial, feel free to contact [viluon](http://www.computercraft.info/forums2/index.php?/user/4290-viluon/) or [Exerro](http://www.computercraft.info/forums2/index.php?/user/2353-exerro/) over at the [ComputerCraft forums](http://www.computercraft.info/forums2/index.php).
+
+Keep your streak up and head over to the [[Tutorials]] section to learn about more awesome features of Sheets. Or you can see the [[Documentation]] if you need technical details.
