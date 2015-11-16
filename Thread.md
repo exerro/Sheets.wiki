@@ -1,15 +1,15 @@
 # Thread class
 
-The thread class is a special kind of coroutine, designed for use with the multitasking aspect of [[Application]].
+The thread class is a wrapper for coroutines, designed for use with the multitasking aspect of [[Application]].
 
 ## Constructor
 
-```lua
+```Lua
 Thread( string f, ... )
 Thread( function f, ... )
 ```
 
-`...` are the arguments to initialise the thread with.
+`vararg` (`...`) are the arguments to initialise the thread with.
 
 ## Variables
 
@@ -17,13 +17,13 @@ Thread( function f, ... )
 
 `Thread.running` - `boolean`
 
-Whether the thread has not finished and not been stopped.
+Whether the thread is running. Equals to false if the thread has finished or has been stopped.
 
 ## Methods
 
 #### stop()
 
-```lua
+```Lua
 Thread:stop()
 ```
 
@@ -31,16 +31,16 @@ Stops the thread from running.
 
 #### restart()
 
-```lua
+```Lua
 Thread:restart()
 ```
 
-Starts the thread over.
+Starts the thread again.
 
 #### resume()
 
-```lua
+```Lua
 Thread:resume( string event, ... )
 ```
 
-Resumes the coroutine of the thread.
+Resumes the coroutine of the thread. Used to pass events to threads.
