@@ -30,22 +30,22 @@ ScrollContainer( Sheet element )
 ## Properties
 
 #### scrollX
-`scrollX` - `number`
+`ScrollContainer.scrollX` - `number`
 
 The current horizontal offset.
 
 #### scrollY
-`scrollY` - `number`
+`ScrollContainer.scrollY` - `number`
 
 The current vertical offset.
 
 #### horizontalPadding
-`horizontalPadding` - `number`
+`ScrollContainer.horizontalPadding` - `number`
 
 The padding on the right side of the content.
 
 #### verticalPadding
-`verticalPadding` - `number`
+`ScrollContainer.verticalPadding` - `number`
 
 The padding on the bottom side of the content.
 
