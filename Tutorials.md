@@ -43,6 +43,7 @@ It's also worth taking a look at the [[Terminology]] before reading through thes
 - [[Animation Tutorial]]
 - [[Styling Tutorial]]
 - [[Dynamic Resizing Content Tutorial]]
+- [[Dynamic Values Tutorial]]
 - [[Intuitive Interfaces Tutorial]]
 
 ### Sheets internals
