@@ -17,10 +17,6 @@ Here is the documentation for everything that makes Sheets. It's worth reading t
 * [[Style]]
 * [[Thread]]
 
-#### Dynamic
-
-* [[DynamicValueVendor]]
-
 #### Elements
 
 * [[Button]]
@@ -33,6 +29,20 @@ Here is the documentation for everything that makes Sheets. It's worth reading t
 * [[ScrollContainer]]
 * [[Text]]
 * [[TextInput]]
+
+#### Dynamic Values
+
+* [[DynamicValueVendor]]
+
+#### Exceptions
+
+* [[Exception]]
+* [[DynamicValueException]]
+* [[IncorrectConstructorException]]
+* [[IncorrectParameterException]]
+* [[ParserException]]
+* [[ResourceLoadException]]
+* [[ThreadRuntimeException]]
 
 #### Graphics
 
@@ -48,16 +58,6 @@ Here is the documentation for everything that makes Sheets. It's worth reading t
 * [[MiscEvent]]
 * [[MouseEvent]]
 * [[TextEvent]]
-
-#### Exceptions
-
-* [[Exception]]
-* [[DynamicValueException]]
-* [[IncorrectConstructorException]]
-* [[IncorrectParameterException]]
-* [[ParserException]]
-* [[ResourceLoadException]]
-* [[ThreadRuntimeException]]
 
 #### Expressions
 
