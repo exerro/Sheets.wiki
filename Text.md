@@ -1,10 +1,17 @@
 # Text Class
 
-> extends [[Sheet]]
-
 The Text is an object with word wrapped text.
 
 > Note, this element uses the `onPreDraw()` callback.
+
+#### Extends [[Sheet]]
+
+#### Style options
+
+- `colour` - The background colour.
+- `textColour` - The text colour.
+- `horizontal-alignment` - The horizontal alignment.
+- `vertical-alignment` - The vertical alignment.
 
 ## Constructor
 
@@ -12,12 +19,8 @@ The Text is an object with word wrapped text.
 Text( number x, number y, number width, number height, string text )
 ```
 
-## Style options
-
-- `colour` - The background colour.
-- `textColour` - The text colour.
-- `horizontal-alignment` - The horizontal alignment.
-- `vertical-alignment` - The vertical alignment.
+## Implements
+* [[IHasText]]
 
 ## Parameters
 
