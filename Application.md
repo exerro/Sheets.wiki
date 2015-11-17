@@ -95,6 +95,14 @@ data = Application:loadResource( string resource, optional string type )
 
 Loads a resource, looking in the application path and root. If `type` is not given, it will be inferred from the extension of the resource.
 
+#### addThread()
+
+```lua
+Thread thread = Application:addThread( Thread thread )
+```
+
+Adds a thread to be resumed by the application, and returns it.
+
 #### isKeyPressed()
 
 ```Lua
