@@ -40,11 +40,11 @@ It's also worth taking a look at the [[Terminology]] before reading through thes
 
 ### Sheets advanced topics
 
-- [[Efficiency Tutorial]]
 - [[Animation Tutorial]]
 - [[Styling Tutorial]]
 - [[Dynamic Resizing Content Tutorial]]
 - [[Dynamic Values Tutorial]]
+- [[Efficiency Tutorial]]
 - [[Intuitive Interfaces Tutorial]]
 
 ### Sheets internals
