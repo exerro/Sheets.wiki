@@ -1,18 +1,12 @@
 # Draggable Class
 
-> extends [[Sheet]]
-
 The Draggable is an object with word wrapped text (default centre aligned) which can be dragged by mouse.
 
 > Note, this element uses the `onPreDraw()` callback.
 
-## Constructor
+#### Extends [[Sheet]]
 
-```Lua
-Draggable( number x, number y, number width, number height, string text )
-```
-
-## Style options
+#### Style options
 
 - `colour` - The background colour.
 - `colour.pressed` - The background colour when pressed.
@@ -22,6 +16,15 @@ Draggable( number x, number y, number width, number height, string text )
 - `horizontal-alignment.pressed` - The horizontal alignment when pressed.
 - `vertical-alignment` - The vertical alignment.
 - `vertical-alignment.pressed` - The vertical alignment when pressed.
+
+## Constructor
+
+```Lua
+Draggable( number x, number y, number width, number height, string text )
+```
+
+## Implements
+* [[IHasText]]
 
 ## Callbacks
 
