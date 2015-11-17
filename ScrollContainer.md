@@ -26,7 +26,7 @@ ScrollContainer( Sheet element )
 
 ## Callbacks
 
-> Note, this element uses the `onPreDraw()` and `onPostDraw` callbacks of [[Sheet]].
+> Note, this element uses the `onPreDraw()`, `onPostDraw()`, and `onMouseEvent()` callbacks of [[Sheet]].
 
 ## Properties
 
