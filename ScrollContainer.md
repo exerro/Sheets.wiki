@@ -1,9 +1,6 @@
-
 # ScrollContainer Class
 
 The ScrollContainer is an object that can add scrollbars to scroll its content if the content's size exceeds the boundaries of the ScrollContainer.
-
-> Note, this element uses the `onPreDraw()` and `onPostDraw()` callbacks.
 
 #### Extends [[Sheet]]
 
@@ -26,6 +23,10 @@ ScrollContainer( number x, number y, number width, number height )
 
 ScrollContainer( Sheet element )
 ```
+
+## Callbacks
+
+> Note, this element uses the `onPreDraw()` and `onPostDraw` callbacks of [[Sheet]].
 
 ## Properties
 
