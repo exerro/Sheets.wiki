@@ -94,6 +94,6 @@ application:run()
 
 That will make a button at the top, left of the screen with the text "Hello world!" on it which stops the application from running when clicked.
 
-You've just created *your first Sheets Application*! How does that feel? Was it difficult? If you didn't understand something in this tutorial, feel free to contact [viluon](http://www.computercraft.info/forums2/index.php?/user/4290-viluon/) or [Exerro](http://www.computercraft.info/forums2/index.php?/user/2353-exerro/) over at the [ComputerCraft forums](http://www.computercraft.info/forums2/index.php).
+You've just created *your first Sheets Application*! How does that feel? Was it difficult? If you didn't understand something in this tutorial, feel free to contact [viluon](http://www.computercraft.info/forums2/index.php?/user/4290-viluon/) or [Exerro](http://www.computercraft.info/forums2/index.php?/user/2353-exerro/) over at the [ComputerCraft forums](http://www.computercraft.info/forums2/index.php) or on [the Gitter chat](https://gitter.im/Exerro/Sheets).
 
 Keep your streak up and head over to the [[Tutorials]] section to learn about more awesome features of Sheets. Or you can see the [[Documentation]] if you need technical details.
