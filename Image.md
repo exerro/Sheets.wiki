@@ -1,10 +1,15 @@
 # Image Class
 
-> extends [[Sheet]]
-
 The Image is a clickable object with bitmap image content.
 
 > Note, this element uses the `onPreDraw()` callback.
+
+#### Extends [[Sheet]]
+
+#### Style options
+
+- `shader` - The shader to apply.
+- `shader.pressed` - The shader to apply when pressed.
 
 ## Constructor
 
@@ -18,11 +23,6 @@ Image( number x, number y, table image )
 ```Lua
 image[y][x] = { backgroundColour, textColour, character }
 ```
-
-## Style options
-
-- `shader` - The shader to apply.
-- `shader.pressed` - The shader to apply when pressed.
 
 ## Callbacks
 
