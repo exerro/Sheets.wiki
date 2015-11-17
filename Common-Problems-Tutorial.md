@@ -1,6 +1,6 @@
 # Common Problems Tutorial
 
-Here are some common problems that you might run into.
+Here are some common problems that you might run into
 
 ### My element isn't showing up.
 
@@ -37,6 +37,6 @@ instead of this:
 element.x = X
 ```
 
-### All my elements are 1 right and one down from the top left of the screen.
+### All my elements are one right and one down from the top left of the screen.
 
 Remember that Sheets uses a 0-based coordinate system. `0, 0` is the top left, and `1, 1` is one down and one across from the origin.
