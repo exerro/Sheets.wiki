@@ -1,21 +1,21 @@
 ### Downloading Sheets
 
-Getting Sheets is easy. Have a look at the [builds](https://github.com/Exerro/Sheets/tree/master/builds) folder and pick the one that suits you best. There are two ways you can load Sheets into your environment, either as an API (via `os.loadAPI`) or as a local library (using `dofile`). We recommend the latter, as using `dofile` means that you can use any file name for the library itself, you don't pollute the global environment and accessing the local table is slightly more efficient.
+Getting Sheets is easy. Have a look at the [releases](https://github.com/Exerro/Sheets/releases) and pick the one that suits you best. There are two ways you can load Sheets into your environment, either as an API (via `os.loadAPI`) or as a local library (using `dofile`). We recommend the latter, as using `dofile` means that you can use any file name for the library itself, you don't pollute the global environment and accessing the local table is slightly more efficient.
 
-Grab the "lib.lua" [build](https://github.com/Exerro/Sheets/tree/master/builds). Then simply load Sheets using this snippet:
+Grab the `lib.lua` from one of the [releases](https://github.com/Exerro/Sheets/releases). Then simply load Sheets using this snippet:
 ```Lua
 -- "/path/to/your/lib.lua" can also be a relative path. It doesn't really matter 
 -- what the file name is, since you are defining the library through the local variable.
 local sheets = dofile "/path/to/your/lib.lua"
 ```
 
-If you'd really like to stick with the monstrous `loadAPI`, download the api.lua [build](https://github.com/Exerro/Sheets/tree/master/builds). Then you have to rename the file to "sheets" (without an extension!), put it in the exact same folder as your code is and finally use this piece of code:
+If you'd really like to stick with the monstrous `loadAPI`, download the `api.lua` from one of the [releases](https://github.com/Exerro/Sheets/releases). Then you have to rename the file to "sheets" (without an extension!), and  use this piece of code:
 ```Lua
--- Notice that "sheets" cannot be a full path. You also can't use an extension here.
-os.loadAPI "sheets"
+-- You can't use an extension here.
+os.loadAPI "path/to/sheets"
 ```
 
-If you'd like to build Sheets yourself (for example if you won't use all the interface elements or other parts of the framework), learn how over at [[Building Sheets]].
+If you'd like to build Sheets yourself (for example if you won't use all the interface elements or other parts of the framework), learn how to over at [[Building Sheets]].
 
 ### Making an application
 
@@ -53,7 +53,7 @@ As this is fairly verbose, it can be shortened to either of the following lines:
 -- This is a nicer way to create buttons
 local button = application.screen:addChild( Button( 0, 0, 20, 5, "Hello world!" ) )
 
--- And this is Exerro's syntactic sugar! Neat, eh?
+-- And this is some syntactic sugar! Neat, eh?
 local button = application.screen + Button( 0, 0, 20, 5, "Hello world!" )
 ```
 
@@ -74,8 +74,9 @@ application:run()
 This is the complete code for your starter application:
 
 ```Lua
--- The best way to load Sheets
-local sheets = dofile "Sheets.lua"
+-- The best* way to load Sheets
+local sheets = dofile "sheets.lua"
+-- best* because it avoids global pollution
 
 -- Create our application
 local application = sheets.Application()
@@ -87,13 +88,13 @@ function button:onClick()
     application:stop()
 end
 
--- And finally launch our new top product!
+-- And finally launch our shiny new product!
 -- Notice that we need no loop here, Sheets handles that for us
 application:run()
 ```
 
 That will make a button at the top, left of the screen with the text "Hello world!" on it which stops the application from running when clicked.
 
-You've just created *your first Sheets Application*! How does that feel? Was it difficult? If you didn't understand something in this tutorial, feel free to contact [viluon](http://www.computercraft.info/forums2/index.php?/user/4290-viluon/) or [Exerro](http://www.computercraft.info/forums2/index.php?/user/2353-exerro/) over at the [ComputerCraft forums](http://www.computercraft.info/forums2/index.php) or on [the Gitter chat](https://gitter.im/Exerro/Sheets).
+You've just created *your first Sheets Application*! How does that feel? Was it difficult? If you didn't understand something in this tutorial, feel free to contact [viluon](http://www.computercraft.info/forums2/index.php?/user/4290-viluon/) or [Exerro](http://www.computercraft.info/forums2/index.php?/user/2353-exerro/) over at the [ComputerCraft forums](http://www.computercraft.info/forums2/index.php) or jump on [the Gitter chat](https://gitter.im/Exerro/Sheets) and say "Hi".
 
-Keep your streak up and head over to the [[Tutorials]] section to learn about more awesome features of Sheets. Or you can see the [[Documentation]] if you need technical details.
+Keep your streak up and head over to the [[Tutorials]] section to learn about more awesome features of Sheets. Alternatively, you can see the [[Documentation]] for all the technical details.
