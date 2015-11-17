@@ -18,12 +18,12 @@ The TextInput is a clickable object with word wrapped text (centre aligned by de
 ## Constructor
 
 ```Lua
-TextInput( number x, number y, number width, number height, string text )
+TextInput( number x, number y, number width )
 ```
 
 ## Callbacks
 
-> Note, this element uses the `onPreDraw()` callback of [[Sheet]].
+> Note, this element uses the `onPreDraw()`, `onMouseEvent()`, `onTextEvent()`, and `onKeyboardEvent()` callbacks of [[Sheet]].
 
 #### onEnter
 ```Lua
@@ -72,10 +72,17 @@ The current horizontal scrolling of the input.
 
 Whether the input is currently focussed.
 
+#### cursor
+
+`TextInput.cursor` - `number`
+
+The cursor position of the input (0 being first character, 1 being the second).
+
 ## Methods
 
 #### setText
-> This method is [chainable](https://github.com/Exerro/Sheets/wiki/Documentation-Style-Guidelines#chainable-methods).
+
+> This method is [chainable](Documentation-Style-Guidelines#chainable-methods).
 
 ```Lua
 TextInput self = TextInput:setText( string text )
@@ -84,7 +91,7 @@ TextInput self = TextInput:setText( string text )
 Sets the text of the input.
 
 #### setScroll
-> This method is [chainable](https://github.com/Exerro/Sheets/wiki/Documentation-Style-Guidelines#chainable-methods).
+> This method is [chainable](Documentation-Style-Guidelines#chainable-methods).
 
 ```Lua
 TextInput self = TextInput:setScroll( number scroll )
@@ -93,7 +100,7 @@ TextInput self = TextInput:setScroll( number scroll )
 Sets the horizontal scroll of the input.
 
 #### setCursor
-> This method is [chainable](https://github.com/Exerro/Sheets/wiki/Documentation-Style-Guidelines#chainable-methods).
+> This method is [chainable](Documentation-Style-Guidelines#chainable-methods).
 
 ```Lua
 TextInput self = TextInput:setCursor( number cursor )
@@ -102,7 +109,7 @@ TextInput self = TextInput:setCursor( number cursor )
 Sets the cursor position of the input and handles scrolling.
 
 #### setSelection
-> This method is [chainable](https://github.com/Exerro/Sheets/wiki/Documentation-Style-Guidelines#chainable-methods).
+> This method is [chainable](Documentation-Style-Guidelines#chainable-methods).
 
 ```Lua
 TextInput self = TextInput:setSelection( number position )
@@ -118,7 +125,7 @@ string text or false = TextInput:getSelectedText()
 Returns the selected text of the input, or false if nothing is selected.
 
 #### write
-> This method is [chainable](https://github.com/Exerro/Sheets/wiki/Documentation-Style-Guidelines#chainable-methods).
+> This method is [chainable](Documentation-Style-Guidelines#chainable-methods).
 
 ```Lua
 TextInput self = TextInput:write( string text )
@@ -127,7 +134,7 @@ TextInput self = TextInput:write( string text )
 Writes text to the input, replacing selected text if necessary, and updating the cursor position.
 
 #### focus
-> This method is [chainable](https://github.com/Exerro/Sheets/wiki/Documentation-Style-Guidelines#chainable-methods).
+> This method is [chainable](Documentation-Style-Guidelines#chainable-methods).
 
 ```Lua
 TextInput self = TextInput:focus()
@@ -136,7 +143,7 @@ TextInput self = TextInput:focus()
 Focusses on the element, invoking callbacks.
 
 #### unfocus
-> This method is [chainable](https://github.com/Exerro/Sheets/wiki/Documentation-Style-Guidelines#chainable-methods).
+> This method is [chainable](Documentation-Style-Guidelines#chainable-methods).
 
 ```Lua
 TextInput self = TextInput:unfocus()
