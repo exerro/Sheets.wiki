@@ -34,7 +34,8 @@ It's also worth taking a look at the [[Terminology]] before reading through thes
 
 - [[Building Sheets]]
 - [[Build Flags Tutorial]]
-- [[Enum Usage Tutorial]]
+- [[Macro Usage Tutorial]]
+- [[Using the Preprocessor Tutorial]]
 - [[Custom Preprocessor Instructions Tutorial]]
 
 ### Sheets advanced topics
