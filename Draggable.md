@@ -2,8 +2,6 @@
 
 The Draggable is an object with word wrapped text (default centre aligned) which can be dragged by mouse.
 
-> Note, this element uses the `onPreDraw()` callback.
-
 #### Extends [[Sheet]]
 
 #### Style options
@@ -27,6 +25,8 @@ Draggable( number x, number y, number width, number height, string text )
 * [[IHasText]]
 
 ## Callbacks
+
+> Note, this element uses the `onPreDraw()` and `onMouseEvent()` callbacks of [[Sheet]].
 
 #### onDrag
 
