@@ -2,8 +2,6 @@
 
 The Panel is an object of fixed colour.
 
-> Note, this element uses the `onPreDraw()` callback.
-
 #### Extends [[Sheet]]
 
 #### Style options
@@ -15,3 +13,7 @@ The Panel is an object of fixed colour.
 ```Lua
 Panel( number x, number y, number width, number height )
 ```
+
+#### Callbacks
+
+> Note, this element uses the `onPreDraw()` callback of [[Sheet]].
