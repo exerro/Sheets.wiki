@@ -42,7 +42,9 @@ ____
 
 Class description.
 
-> Extends [link to super]
+#### Extends [Super Class](#extends)
+
+[Misc information, things like [[Style]] options, etc]
 
 ## Constructor
 
@@ -55,6 +57,8 @@ Class( typed parameters )
 * List of interfaces the class implements, with links to respective documentation.
 
 ## Callbacks
+
+> Notes of used callbacks of super class, if any.
 
 #### Callback name
 
