@@ -22,6 +22,7 @@ Draggable( number x, number y, number width, number height, string text )
 ```
 
 ## Implements
+
 * [[IHasText]]
 
 ## Callbacks
@@ -62,20 +63,3 @@ Called when the draggable is clicked.
 Draggable:onHold( number button, number x, number y )
 ```
 Called when the draggable is held.
-
-## Properties
-
-#### text
-
-`Draggable.text` - `string`
-
-The text shown by the draggable.
-
-## Methods
-
-#### setText
-```Lua
-Draggable:setText( string text )
-```
-
-Sets the text of the draggable.
