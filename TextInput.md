@@ -1,18 +1,12 @@
 # TextInput Class
 
-> extends [[Sheet]]
-
 The TextInput is a clickable object with word wrapped text (centre aligned by default).
 
 > Note, this element uses the `onPreDraw()` callback.
 
-## Constructor
+#### Extends [[Sheet]]
 
-```Lua
-TextInput( number x, number y, number width, number height, string text )
-```
-
-## Style options
+#### Style options
 
 - `colour` - The background colour.
 - `colour.focussed` - The background colour when focussed.
@@ -22,6 +16,12 @@ TextInput( number x, number y, number width, number height, string text )
 - `textColour.highlighted` - The text colour of highlighted text.
 - `mask` - The text masking.
 - `mask.focussed` - The text masking when focussed.
+
+## Constructor
+
+```Lua
+TextInput( number x, number y, number width, number height, string text )
+```
 
 ## Callbacks
 
