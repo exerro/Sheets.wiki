@@ -1,4 +1,4 @@
-# Common Problems Tutorial
+# Common Problems
 
 Here are some common problems that you might run into
 
