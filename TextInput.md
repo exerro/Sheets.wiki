@@ -2,8 +2,6 @@
 
 The TextInput is a clickable object with word wrapped text (centre aligned by default).
 
-> Note, this element uses the `onPreDraw()` callback.
-
 #### Extends [[Sheet]]
 
 #### Style options
@@ -24,6 +22,8 @@ TextInput( number x, number y, number width, number height, string text )
 ```
 
 ## Callbacks
+
+> Note, this element uses the `onPreDraw()` callback of [[Sheet]].
 
 #### onEnter
 ```Lua
