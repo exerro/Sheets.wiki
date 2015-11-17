@@ -1,11 +1,21 @@
 
 # ScrollContainer Class
 
-> extends [[Sheet]]
-
 The ScrollContainer is an object that can add scrollbars to scroll its content if the content's size exceeds the boundaries of the ScrollContainer.
 
 > Note, this element uses the `onPreDraw()` and `onPostDraw()` callbacks.
+
+#### Extends [[Sheet]]
+
+#### Style options
+
+- `colour` - The background colour.
+- `horizontal-bar` - The colour of the horizontal bar tray.
+- `horizontal-bar.bar` - The colour of the horizontal bar.
+- `horizontal-bar.active` - The colour of the horizontal bar when held.
+- `vertical-bar` - The colour of the vertical bar tray.
+- `vertical-bar.bar` - The colour of the vertical bar.
+- `vertical-bar.active` - The colour of the vertical bar when held.
 
 ## Constructor
 
@@ -16,16 +26,6 @@ ScrollContainer( number x, number y, number width, number height )
 
 ScrollContainer( Sheet element )
 ```
-
-## Style options
-
-- `colour` - The background colour.
-- `horizontal-bar` - The colour of the horizontal bar tray.
-- `horizontal-bar.bar` - The colour of the horizontal bar.
-- `horizontal-bar.active` - The colour of the horizontal bar when held.
-- `vertical-bar` - The colour of the vertical bar tray.
-- `vertical-bar.bar` - The colour of the vertical bar.
-- `vertical-bar.active` - The colour of the vertical bar when held.
 
 ## Properties
 
