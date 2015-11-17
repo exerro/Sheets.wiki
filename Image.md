@@ -2,8 +2,6 @@
 
 The Image is a clickable object with bitmap image content.
 
-> Note, this element uses the `onPreDraw()` callback.
-
 #### Extends [[Sheet]]
 
 #### Style options
@@ -25,6 +23,8 @@ image[y][x] = { backgroundColour, textColour, character }
 ```
 
 ## Callbacks
+
+> Note, this element uses the `onPreDraw()` callback of [[Sheet]].
 
 #### onClick
 ```Lua
