@@ -51,10 +51,10 @@ As this is fairly verbose, it can be shortened to either of the following lines:
 
 ```Lua
 -- This is a nicer way to create buttons
-local button = application.screen:addChild( Button( 0, 0, 20, 5, "Hello world!" ) )
+local button = application.screen:addChild( sheets.Button( 0, 0, 20, 5, "Hello world!" ) )
 
 -- And this is some syntactic sugar! Neat, eh?
-local button = application.screen + Button( 0, 0, 20, 5, "Hello world!" )
+local button = application.screen + sheets.Button( 0, 0, 20, 5, "Hello world!" )
 ```
 
 Now, just to make things fancy, let's give the button an `onClick` callback. Callbacks are just functions that are called when something happens, for example, when the button is clicked. This way, there is no need to constantly poll for events, as the callback is invoked (called) automatically.
@@ -81,7 +81,7 @@ local sheets = dofile "sheets.lua"
 -- Create our application
 local application = sheets.Application()
 -- Add a button directly to our application screen
-local button = application.screen + Button( 0, 0, 20, 5, "Hello world!" )
+local button = application.screen + sheets.Button( 0, 0, 20, 5, "Hello world!" )
 
 function button:onClick()
     -- If we click the button, stop the application from running
