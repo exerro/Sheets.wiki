@@ -38,6 +38,7 @@ Here is the documentation for everything that makes Sheets. It's worth reading t
 
 * [[Exception]]
 * [[DynamicValueException]]
+* [[ExpressionException]]
 * [[IncorrectConstructorException]]
 * [[IncorrectParameterException]]
 * [[ParserException]]
