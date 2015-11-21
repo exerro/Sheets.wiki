@@ -38,7 +38,7 @@ Application is a class that handles events and screens. If you want to use Sheet
 Now, to add some things. Let's make a button.
 
 ```Lua
-local button = Button( 0, 0, 20, 5, "Hello world!" )
+local button = sheets.Button( 0, 0, 20, 5, "Hello world!" )
 ```
 
 This, however, won't draw. The button is floating around in a void, and won't do anything. To add it to the screen, you need to do this:
