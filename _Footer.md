@@ -1,1 +1,1 @@
-[Go to top you fuckin wanker](#)
+[Go to top](#)
